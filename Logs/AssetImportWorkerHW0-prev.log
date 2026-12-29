@@ -1,0 +1,662 @@
+Built from '6000.7/respin/6000.7.1f1-618ebe43abe6' branch; Version is '6000.7.1f1 (d6f3d73be958) revision 14087127'; Using compiler version '195136248'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'en' Physical Memory: 16068 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-28T01:49:37Z
+
+COMMAND LINE ARGUMENTS:
+D:\unity\6000.7.1f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW0
+-projectPath
+D:/unity/LAST DROP
+-logFile
+Logs/AssetImportWorkerHW0.log
+-srvPort
+60682
+-parentPid
+18344
+-analyticsCloudUserId
+anonymous
+-analyticsCloudProjectId
+85cff183-dbce-496d-b64c-8d58d2d517e2
+-analyticsLocalProjectId
+69c6263e5204ac640935fdaf2d604077
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+f45cd443ae31413cecd74cc7c742749672c587fb
+-cbmMachineId
++U+EOuAChkn8Hkspe6OMA9BRs+E=
+-licensingIpc
+LicenseClient-lhuan
+-noDiagnosticSwitchPersistentStore
+-coreBusinessMetricsProcessGuid
+57967f95aa023a24eb680072a64b68c0
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-import-worker-d3d12-device-filter
+-name
+AssetImport
+Successfully changed project path to: D:/unity/LAST DROP
+D:/unity/LAST DROP
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [12384]  Target information:
+
+Player connection [12384]  * "[IP] 26.140.238.172 [Port] 0 [Flags] 2 [Guid] 491929520 [EditorId] 491929520 [Version] 1048832 [Id] WindowsEditor(7,ngonnnnvlll) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [12384]  * "[IP] 192.168.1.8 [Port] 0 [Flags] 2 [Guid] 491929520 [EditorId] 491929520 [Version] 1048832 [Id] WindowsEditor(7,ngonnnnvlll) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [12384] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [12384] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 25816f6075e7dcc1aead86fbf166c2f2
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+Active build profile path: `Assets/Settings/Build Profiles/Windows.asset`
+Got setting from build profile YAML, name `m_BuildTarget`, value `19`
+Got setting from build profile YAML, name `m_Subtarget`, value `2`
+Refreshing native plugins compatible for Editor in 2.07 ms, found 3 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.1f1 (d6f3d73be958)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path D:/unity/6000.7.1f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/unity/LAST DROP/Assets
+Forcing GfxDevice: Direct3D 12
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce MX550
+[D3D12 Device Filter] Driver Version: 32.0.15.9621
+[D3D12 Device Filter] Feature Level: 12.1
+[D3D12 Device Filter] Graphics Memory: 1905 MB
+[D3D12 Device Filter] Processor Count: 16
+[D3D12 Device Filter] Device Type: Discrete
+[D3D12 Device Filter] D3D12 API denied by user filter: {"Graphics Memory Comparator": Less Than"Graphics Memory": "3600", "Device Type:": Do Not Care}
+Asset import worker: the D3D12 device filter rejected this GPU, ignoring -force-d3d12 and falling back.
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce MX550 (ID=0x1f9f)
+    Vendor:   NVIDIA
+    VRAM:     1905 MB
+    Driver:   32.0.15.9621
+Initialize mono
+Mono path[0] = 'D:/unity/6000.7.1f1/Editor/Data/Managed'
+Mono path[1] = 'D:/unity/6000.7.1f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'D:/unity/6000.7.1f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/unity/6000.7.1f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56976
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/unity/6000.7.1f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: D:/unity/6000.7.1f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.096050 seconds.
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.151 seconds
+Domain Reload Profiling: 5185ms
+	BeginReloadAssembly (625ms)
+		CreateAndSetChildDomain (3ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (102ms)
+	initialDomainReloadingComplete (1209ms)
+	LoadAllAssembliesAndSetupDomain (1071ms)
+		LoadAssemblies (619ms)
+		TypeCache.Refresh (687ms)
+			TypeCache.ScanAssembly (657ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (2156ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (606ms)
+			ProcessInitializeOnLoadAttributes (228ms)
+			ProcessInitializeOnLoadMethodAttributes (666ms)
+			EditorAssembliesLoaded (3ms)
+	Serialization: 134ms
+		Read: 134ms, 3648414 bytes
+		Write: 0ms, 0 bytes
+Initializing Unity extensions:
+[Licensing::Module] Connecting to the Unity Licensing Client...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lhuan" at "2026-12-28T01:49:45.2175415Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 17500, path: "D:/unity/6000.7.1f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              4563823447f74cfdbe3130eb9e90ee8a
+  Correlation Id:          1c93804c14f343df573d57c1237ad5d5
+  External correlation Id: 7637086272098460373
+  Machine Id:              +U+EOuAChkn8Hkspe6OMA9BRs+E=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-lhuan" (connect: 0.00s, validation: 0.00s, handshake: 0.17s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lhuan-notifications" at "2026-12-28T01:49:45.3927522Z"
+[Licensing::Module] The re-connection attempt was successful.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968241320057-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com:443 after 12 ms: Could not connect to server
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com:443 after 8 ms: Could not connect to server
+Import Worker Mode flag is 0x00
+Got setting from build profile YAML, name `m_Development`, value `0`
+Begin MonoManager ReloadAssembly
+Got setting from build profile YAML, name `m_Development`, value `0`
+Symbol file LoadedFromMemory is not a mono symbol file
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 2.71 ms, found 3 plugins.
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.879 seconds
+Domain Reload Profiling: 5352ms
+	BeginReloadAssembly (647ms)
+		DisableScriptedObjects (45ms)
+		CreateAndSetChildDomain (94ms)
+	RebuildCommonClasses (24ms)
+	RebuildNativeTypeToScriptingClass (41ms)
+	initialDomainReloadingComplete (194ms)
+	LoadAllAssembliesAndSetupDomain (1564ms)
+		LoadAssemblies (755ms)
+		TypeCache.Refresh (432ms)
+			TypeCache.ScanAssembly (400ms)
+		AnalyzeDomain (148ms)
+			BuildScriptInfoCaches (137ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (2881ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			BeforeProcessingInitializeOnLoad (435ms)
+			ProcessInitializeOnLoadAttributes (1047ms)
+			ProcessInitializeOnLoadMethodAttributes (173ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (44ms)
+	Serialization: 451ms
+		Read: 342ms, 7963245 bytes
+		Write: 108ms, 141312 bytes
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Curl error 7: Failed to connect to config.uca.cloud.unity3d.com:443 after 4 ms: Could not connect to server
+Curl error 7: Failed to connect to config.uca.cloud.unity3d.com:443 after 4 ms: Could not connect to server
+Unloading 5067 unused Assets / (5.4 MB). Loaded Objects now: 6127.
+Memory consumption went from 374.4 MB to 369.0 MB.
+Total: 26.511600 ms (FindLiveObjects: 1.381800 ms CreateObjectMapping: 1.100900 ms MarkObjects: 19.490600 ms  DeleteObjects: 4.074400 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 6127.
+Memory consumption went from 363.6 MB to 361.0 MB.
+Total: 14.030300 ms (FindLiveObjects: 0.569400 ms CreateObjectMapping: 0.221000 ms MarkObjects: 12.231400 ms  DeleteObjects: 0.715800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:49:52.8501868Z
+  Time since last request: 58453.82687260000239 seconds.
+  importAddress: GUID: dc950ffe35d587b4cb76b17b86c42275 - Path: Assets/Scenes/GamePlay.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: dc950ffe35d587b4cb76b17b86c42275 - Path: Assets/Scenes/GamePlay.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: dc950ffe35d587b4cb76b17b86c42275' -> (Import Result ID: '78531743bbd5e6a1b2a7c4169b4ba4c6') in 0.472 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0bfbd70a6dfb6d878ab019748290e79a DependenciesID=facdb778563eb24832f7a4ba3502b879 StaticDependenciesID=9257c56ae6a6cac15f26e2db04f4fdc1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:49:53.4043004Z
+  Time since last request: 0.0028354 seconds.
+  importAddress: GUID: 29f2a05c442c1994091df49e46d8f5f5 - Path: Assets/ShopAset/RPG Tiny Fantasy Forest PBR/Material/Special/Grass03.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 29f2a05c442c1994091df49e46d8f5f5 - Path: Assets/ShopAset/RPG Tiny Fantasy Forest PBR/Material/Special/Grass03.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 29f2a05c442c1994091df49e46d8f5f5' -> (Import Result ID: 'c4ad39daab5bdc4dd92c265631279065') in 0.198 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a415c2bf7b47f5fb7e202a622a64effc DependenciesID=1fe9a7c693ec580c43b85865a1a8f3f0 StaticDependenciesID=16a8834ed9ff4361af53544c089cca64 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:49:53.6874703Z
+  Time since last request: 0.0032126 seconds.
+  importAddress: GUID: b4c8f44c7e43ec8429beca38ed8a6eb3 - Path: Assets/ShopAset/RPG Tiny Fantasy Forest PBR/Material/Special/Water_Ocean.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b4c8f44c7e43ec8429beca38ed8a6eb3 - Path: Assets/ShopAset/RPG Tiny Fantasy Forest PBR/Material/Special/Water_Ocean.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b4c8f44c7e43ec8429beca38ed8a6eb3' -> (Import Result ID: '70a10b639ff958ea42abf65f43235386') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=114b658255fa24b4051e429f53bcb849 DependenciesID=d6b240f42306f1012d7634f9ae5301e4 StaticDependenciesID=9e145c5e39c34bfb5dd5f035bcf90e17 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:49:53.8137652Z
+  Time since last request: 0.0042352 seconds.
+  importAddress: GUID: 84021538fa741cb4493b433d4bac21fc - Path: Assets/ShopAset/RPG Tiny Fantasy Forest PBR/Material/Special/Grass01.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 84021538fa741cb4493b433d4bac21fc - Path: Assets/ShopAset/RPG Tiny Fantasy Forest PBR/Material/Special/Grass01.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 84021538fa741cb4493b433d4bac21fc' -> (Import Result ID: '9ae668e71c3d559fd5276bcfa2991e92') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cafc95ace4ada6de1a86d9d9e774689e DependenciesID=8fcf56d2ae05af2307832aa0829e8793 StaticDependenciesID=cce205971160aea0585214bb7fcf0402 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:53:20.6359742Z
+  Time since last request: 206.69381480000001 seconds.
+  importAddress: GUID: 43444ec4be8044444bf296acd6ccf326 - Path: Assets/Script/Enemy/EnemyAI.cs - Importer: PreviewImporter
+Importing 'GUID: 43444ec4be8044444bf296acd6ccf326 - Path: Assets/Script/Enemy/EnemyAI.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 43444ec4be8044444bf296acd6ccf326' -> (Import Result ID: 'a4c456cbc9800a892822fe344874e478') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1d4b8b32c564e35cde18a6f7ff24e684 DependenciesID=f10087ec74b57c30966f1baf323d3404 StaticDependenciesID=82d9c9f434c6110bf539096db876638b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.45 ms, found 3 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5055 unused Assets / (5.1 MB). Loaded Objects now: 6129.
+Memory consumption went from 369.4 MB to 364.3 MB.
+Total: 17.356900 ms (FindLiveObjects: 0.933600 ms CreateObjectMapping: 0.563500 ms MarkObjects: 13.018200 ms  DeleteObjects: 2.515200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:53:50.7500183Z
+  Time since last request: 30.085648 seconds.
+  importAddress: GUID: 9e4571b4e958fd24fbfb5137e6b52f10 - Path: Assets/Script/Player/PlayerController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 9e4571b4e958fd24fbfb5137e6b52f10 - Path: Assets/Script/Player/PlayerController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 9e4571b4e958fd24fbfb5137e6b52f10' -> (Import Result ID: '39faa0dc361a8ca4727b593206b55ebe') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cca7cccdfbd6633e741719ceb56866e4 DependenciesID=5756ebae4889ac676f547f32ac1f21ca StaticDependenciesID=dd88421a117307b94efb06d3f11c5086 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.63 ms, found 3 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5055 unused Assets / (5.0 MB). Loaded Objects now: 6129.
+Memory consumption went from 369.6 MB to 364.5 MB.
+Total: 14.575000 ms (FindLiveObjects: 0.838100 ms CreateObjectMapping: 0.398200 ms MarkObjects: 10.993500 ms  DeleteObjects: 2.023400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.877 seconds
+Domain Reload Profiling: 3737ms
+	BeginReloadAssembly (542ms)
+		DisableScriptedObjects (35ms)
+		CreateAndSetChildDomain (90ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (129ms)
+	LoadAllAssembliesAndSetupDomain (1152ms)
+		LoadAssemblies (477ms)
+		TypeCache.Refresh (18ms)
+		AnalyzeDomain (313ms)
+			BuildScriptInfoCaches (305ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1879ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (195ms)
+			ProcessInitializeOnLoadAttributes (549ms)
+			ProcessInitializeOnLoadMethodAttributes (96ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (56ms)
+	Serialization: 219ms
+		Read: 158ms, 288144 bytes
+		Write: 61ms, 294564 bytes
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5065 unused Assets / (4.2 MB). Loaded Objects now: 6131.
+Memory consumption went from 385.2 MB to 381.0 MB.
+Total: 11.259100 ms (FindLiveObjects: 0.784300 ms CreateObjectMapping: 0.338800 ms MarkObjects: 8.006200 ms  DeleteObjects: 1.865900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 17 unused Assets / (2.7 MB). Loaded Objects now: 6131.
+Memory consumption went from 374.6 MB to 372.0 MB.
+Total: 14.525300 ms (FindLiveObjects: 0.404000 ms CreateObjectMapping: 0.175700 ms MarkObjects: 13.382800 ms  DeleteObjects: 0.392400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:09.8552587Z
+  Time since last request: 259.02996669999999 seconds.
+  importAddress: GUID: 4bacafc58b8d5414483ae1186f20355f - Path: Assets/Creep Horror Creature/Textures/tex2/Creep_Roughness.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4bacafc58b8d5414483ae1186f20355f - Path: Assets/Creep Horror Creature/Textures/tex2/Creep_Roughness.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4bacafc58b8d5414483ae1186f20355f' -> (Import Result ID: '384a212c7f2577fd0ecfbe704a856d36') in 0.242 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=52b316d1548b29e16a3d02c949f5394f DependenciesID=9b875a46abb3a725cb6dcaa0ed69adb7 StaticDependenciesID=beef93e01e35e0568f93ff60e89243e3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:10.1214814Z
+  Time since last request: 0.0018342 seconds.
+  importAddress: GUID: 638331ff6f17bd84f947d4705c387008 - Path: Assets/Creep Horror Creature/Textures/tex3 - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 638331ff6f17bd84f947d4705c387008 - Path: Assets/Creep Horror Creature/Textures/tex3 - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 638331ff6f17bd84f947d4705c387008' -> (Import Result ID: 'e1884f06dc452b17b626b1f8979f13dd') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b76a3250c1ec7718709d1b1d613e125c DependenciesID=929d0a4a9ff1c21dbea60f5d53e3bccd StaticDependenciesID=214142f4d1f9c26d6def156383603cb8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:10.149493Z
+  Time since last request: 0.002119 seconds.
+  importAddress: GUID: 353d5ce6d51195c489ac0723cf2157d7 - Path: Assets/Creep Horror Creature/Textures/tex3/scatter.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 353d5ce6d51195c489ac0723cf2157d7 - Path: Assets/Creep Horror Creature/Textures/tex3/scatter.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 353d5ce6d51195c489ac0723cf2157d7' -> (Import Result ID: '90928a4dc40c439e9bdd4df91d15d602') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fe94a1346d244a2b5580d91abff9ac4b DependenciesID=e990434c22e58968b0bff18215215fcf StaticDependenciesID=b5cd57e91c53568d70ce555e2687998e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:10.1853886Z
+  Time since last request: 0.0022076 seconds.
+  importAddress: GUID: ec171d911a6f5da46a3002c033c7fa6a - Path: Assets/Creep Horror Creature/Textures/tex3/Creep_Normal_DirectX.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ec171d911a6f5da46a3002c033c7fa6a - Path: Assets/Creep Horror Creature/Textures/tex3/Creep_Normal_DirectX.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ec171d911a6f5da46a3002c033c7fa6a' -> (Import Result ID: '94fbf6faf393b51a64ec5cfacb3c9b25') in 0.025 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ce247a0fabb89b196f1195ee44d756b1 DependenciesID=a76200b0d64a66c227e2531d84b521a0 StaticDependenciesID=a81febbec90332fb18337b121b36eb59 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:10.2371681Z
+  Time since last request: 0.0013438 seconds.
+  importAddress: GUID: c3be7f6d491b1694eb26ed8bd370d042 - Path: Assets/Creep Horror Creature/Textures/tex/Creep_BaseColor.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c3be7f6d491b1694eb26ed8bd370d042 - Path: Assets/Creep Horror Creature/Textures/tex/Creep_BaseColor.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c3be7f6d491b1694eb26ed8bd370d042' -> (Import Result ID: 'dce3870916590e50260308bb374dff0b') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d99bfe8df83034e1103efa94f29335f0 DependenciesID=a3e0dafcd7f5ba73e162a7cfefd5ae4b StaticDependenciesID=b0ff8a1f00de65235736ac10273a3c22 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:10.3013104Z
+  Time since last request: 0.0089499 seconds.
+  importAddress: GUID: 7acfa210781346e418f73a099b4b56a4 - Path: Assets/Creep Horror Creature/Materials - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7acfa210781346e418f73a099b4b56a4 - Path: Assets/Creep Horror Creature/Materials - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7acfa210781346e418f73a099b4b56a4' -> (Import Result ID: '7e1df009d2641be830c082363079ac5f') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4fa4eeecbcab99d25e3e461e656b2512 DependenciesID=598570a1b2ff1748937051eca8a53c60 StaticDependenciesID=38359c97ef71c32bfba6608a4bee15e2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:10.3348158Z
+  Time since last request: 0.0024189 seconds.
+  importAddress: GUID: f3978c44f7fb36246b698fdea7f77528 - Path: Assets/Creep Horror Creature/Prefabs/Creep3.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f3978c44f7fb36246b698fdea7f77528 - Path: Assets/Creep Horror Creature/Prefabs/Creep3.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f3978c44f7fb36246b698fdea7f77528' -> (Import Result ID: 'd8ffb14dfe99a1b03f7dadd88b82b940') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=94b671839f77a1a7a7382c12bb9b94ce DependenciesID=99590a61b99c9b3dbf69a489bdeec751 StaticDependenciesID=7f4b4d390520d56e8f6016368d8abb11 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 243
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:10.4054155Z
+  Time since last request: 0.0018701 seconds.
+  importAddress: GUID: 355502ed147ce0f44b33d9c7ab1dca06 - Path: Assets/Creep Horror Creature/DemoSceneAssets/DemoAnimCont.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 355502ed147ce0f44b33d9c7ab1dca06 - Path: Assets/Creep Horror Creature/DemoSceneAssets/DemoAnimCont.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 355502ed147ce0f44b33d9c7ab1dca06' -> (Import Result ID: 'd69bca4f5e550cd27a3c9568b612a059') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=48cdb1a2a68b060618aba1fb2cc7762b DependenciesID=2ddee05f2c4b8d1c0450fbb45b9466da StaticDependenciesID=92a5a72f3bcd317468683bac95082795 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 41
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:10.456637Z
+  Time since last request: 0.0017705 seconds.
+  importAddress: GUID: 3b35ad8b923382247a321a16fee189c1 - Path: Assets/Creep Horror Creature/DemoSceneAssets - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3b35ad8b923382247a321a16fee189c1 - Path: Assets/Creep Horror Creature/DemoSceneAssets - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3b35ad8b923382247a321a16fee189c1' -> (Import Result ID: '94fe954a5e84fe14de76558c0fe920ac') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f78b4b757025443d1a4c287a6405a207 DependenciesID=6a33c7930d0fbab4a0bdcfef38a71c4e StaticDependenciesID=267666bdca0d9a4c551e2df43ac0e171 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:10.490428Z
+  Time since last request: 0.0012729 seconds.
+  importAddress: GUID: 51d2992e2c68ad44381a00b8d1936e04 - Path: Assets/Creep Horror Creature/Textures/tex/Creep_Normal_DirectX.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 51d2992e2c68ad44381a00b8d1936e04 - Path: Assets/Creep Horror Creature/Textures/tex/Creep_Normal_DirectX.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 51d2992e2c68ad44381a00b8d1936e04' -> (Import Result ID: 'd6e529437c36f088a9ce05f5eb025586') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=34af21faaf24a21b4a0223604cd74bac DependenciesID=54d2237358c8a7d24c85402ac76e24c6 StaticDependenciesID=1d7d854200595c1d5b0d8030fc86efd9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:10.5486655Z
+  Time since last request: 0.0012462 seconds.
+  importAddress: GUID: c936b80e310e5c04eb20b86b2e7d467b - Path: Assets/Creep Horror Creature/Textures/tex3/occlusion.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c936b80e310e5c04eb20b86b2e7d467b - Path: Assets/Creep Horror Creature/Textures/tex3/occlusion.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c936b80e310e5c04eb20b86b2e7d467b' -> (Import Result ID: 'a4b1166fa5517d0a2fae87c84f0d34b9') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c1f37221da8d253e00ff5d694079e126 DependenciesID=818d9c8fab42d099b848d17839ef1de1 StaticDependenciesID=65611ed4fea60112da7594e11a31e894 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:10.5899149Z
+  Time since last request: 0.001904 seconds.
+  importAddress: GUID: af69d37b180cc2f49b87e760dfaa46bb - Path: Assets/Creep Horror Creature/Meshes/Creep_mesh_lod1.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: af69d37b180cc2f49b87e760dfaa46bb - Path: Assets/Creep Horror Creature/Meshes/Creep_mesh_lod1.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: af69d37b180cc2f49b87e760dfaa46bb' -> (Import Result ID: '16bf7f65555efd14013c585bda418066') in 0.098 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=91d8e761f0247da1e9cfd9a6dbdc336c DependenciesID=0e343cfafd4b1348a73555b3f1c3a2be StaticDependenciesID=1c245898f53ecb47bb36c5402ae3aba7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 138
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:10.7183964Z
+  Time since last request: 0.001348 seconds.
+  importAddress: GUID: 6426fb4b6fe57a74a80a274c7d2bb0cf - Path: Assets/Creep Horror Creature/DemoSceneAssets/plane_DefaultMaterial_AlbedoTransparency.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6426fb4b6fe57a74a80a274c7d2bb0cf - Path: Assets/Creep Horror Creature/DemoSceneAssets/plane_DefaultMaterial_AlbedoTransparency.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6426fb4b6fe57a74a80a274c7d2bb0cf' -> (Import Result ID: '2b4fb6391a6445a65de4b303be65b88e') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7159c80f7bc5e25c8b10d183d3e433a9 DependenciesID=e41239498cc9f824ffe300c42b5c2338 StaticDependenciesID=dd25f9f1c0abbbfa43ec46a9daa06fcc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:10.7642417Z
+  Time since last request: 0.0029489 seconds.
+  importAddress: GUID: adb64b041f3420046b2f7923bd135a1a - Path: Assets/Creep Horror Creature/Meshes - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: adb64b041f3420046b2f7923bd135a1a - Path: Assets/Creep Horror Creature/Meshes - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: adb64b041f3420046b2f7923bd135a1a' -> (Import Result ID: 'e8ce4030a658828fc63f375f28b58d57') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=91fadbfdead59f1528b9cfd25a422174 DependenciesID=ead07693cb7465297d9dcc3c6fb0b2fd StaticDependenciesID=9b5ad11d336bab8e78a7abc52b4c4588 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:10.8072125Z
+  Time since last request: 0.0025191 seconds.
+  importAddress: GUID: ea2ae3e15b925e44ebcd4b7b2101fc23 - Path: Assets/Creep Horror Creature - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ea2ae3e15b925e44ebcd4b7b2101fc23 - Path: Assets/Creep Horror Creature - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ea2ae3e15b925e44ebcd4b7b2101fc23' -> (Import Result ID: '6af9e37b8b6a65065bac8ba3732e7fa4') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=da8595382a41b6cad54b91ebc6ffd8ba DependenciesID=1c93773083ce482d523dc7af8e700c27 StaticDependenciesID=f965aaa89d689260341eee2413d0a581 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:10.8461005Z
+  Time since last request: 0.0029987 seconds.
+  importAddress: GUID: e53b501690cc9aa48b3d425778b4bfd9 - Path: Assets/Creep Horror Creature/Materials/Creep3_mat.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e53b501690cc9aa48b3d425778b4bfd9 - Path: Assets/Creep Horror Creature/Materials/Creep3_mat.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e53b501690cc9aa48b3d425778b4bfd9' -> (Import Result ID: 'e7481ca1343ac36d66196e35bcf7fdb7') in 0.115 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1281136a970d26998e06f6761e671f15 DependenciesID=24912f5cf24e32525006384c54aa0012 StaticDependenciesID=adda4ff7a155e654e2c52a134a0ab5b6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:11.0043182Z
+  Time since last request: 0.002058 seconds.
+  importAddress: GUID: 7414c45ffd152f44f9a2261c7a3ffb91 - Path: Assets/Creep Horror Creature/DemoSceneAssets/plane_DefaultMaterial_MetallicSmoothness.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7414c45ffd152f44f9a2261c7a3ffb91 - Path: Assets/Creep Horror Creature/DemoSceneAssets/plane_DefaultMaterial_MetallicSmoothness.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7414c45ffd152f44f9a2261c7a3ffb91' -> (Import Result ID: 'e6b6aec108230bfebccdae7c590bda4b') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ed95c7cdbfb11c149a4762a6080043c2 DependenciesID=85e327c3134b0c461f55f9a0ee203696 StaticDependenciesID=5443118783531179c968ae91ac22b56f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:11.0469265Z
+  Time since last request: 0.0024742 seconds.
+  importAddress: GUID: ab19edf13502fbd47b8cf14a3163dcab - Path: Assets/Creep Horror Creature/DemoSceneAssets/DemoScenePlaneMat.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ab19edf13502fbd47b8cf14a3163dcab - Path: Assets/Creep Horror Creature/DemoSceneAssets/DemoScenePlaneMat.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ab19edf13502fbd47b8cf14a3163dcab' -> (Import Result ID: '1acaeb912577bc36879f56d4f7364e94') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e6f21a17131cb312ee2dbd48fe2801b6 DependenciesID=a7991fe691dd4874e235af5570892204 StaticDependenciesID=60cd8eb6b0f14c94d3657b19b798a51e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:11.0877158Z
+  Time since last request: 0.0024552 seconds.
+  importAddress: GUID: 1eff00a24882aa346bc0c59972ff7f68 - Path: Assets/Creep Horror Creature/Materials/Creep1_mat.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1eff00a24882aa346bc0c59972ff7f68 - Path: Assets/Creep Horror Creature/Materials/Creep1_mat.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1eff00a24882aa346bc0c59972ff7f68' -> (Import Result ID: '49554b929d1df8ccec7dd3e38ba677bb') in 0.059 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=01e35d6417d8d04a3bb9dccf71f58f6a DependenciesID=dcef320523202c2b62baf3f47a8a9b92 StaticDependenciesID=434a13a3eb91ec55747488bbf2245259 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:11.2001347Z
+  Time since last request: 0.002237 seconds.
+  importAddress: GUID: 736d9b6408b57274eaf00457ff5199b5 - Path: Assets/Creep Horror Creature/Textures/tex2/Creep_Metallic.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 736d9b6408b57274eaf00457ff5199b5 - Path: Assets/Creep Horror Creature/Textures/tex2/Creep_Metallic.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 736d9b6408b57274eaf00457ff5199b5' -> (Import Result ID: 'b5b8c959f415314ceaa8250659e41cd8') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cd6c6cab27f5fc9c211cf3b00f116196 DependenciesID=481e52e5f66b2267dc722384f855b4a6 StaticDependenciesID=9f8946af5a904bd7db3d080e388fb9f8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:17.0469028Z
+  Time since last request: 5.7970816 seconds.
+  importAddress: GUID: d66c23583a584ef4195dbea312c0b2a7 - Path: Assets/Kevin Iglesias/Characters/Humanoid Giant/Prefabs/Giant01 - Golem.prefab - Importer: PreviewImporter
+Importing 'GUID: d66c23583a584ef4195dbea312c0b2a7 - Path: Assets/Kevin Iglesias/Characters/Humanoid Giant/Prefabs/Giant01 - Golem.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d66c23583a584ef4195dbea312c0b2a7' -> (Import Result ID: 'd9c19f429992ef2d304bce8cd4228cfb') in 0.938 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=96784db4b4cc49cdd4a8707a4bb055a5 DependenciesID=6e443256886260b7968a1d61de95cc97 StaticDependenciesID=52a5079f7c3b69668dbbf526099f8c05 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 134
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:26.2683193Z
+  Time since last request: 8.2455234 seconds.
+  importAddress: GUID: e53b501690cc9aa48b3d425778b4bfd9 - Path: Assets/Creep Horror Creature/Materials/Creep3_mat.mat - Importer: PreviewImporter
+Importing 'GUID: e53b501690cc9aa48b3d425778b4bfd9 - Path: Assets/Creep Horror Creature/Materials/Creep3_mat.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e53b501690cc9aa48b3d425778b4bfd9' -> (Import Result ID: '07ad3d975383df528e828c6970417075') in 0.131 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fa908f5a35e34f59c0918986977a6912 DependenciesID=ec41f427f6a388b0da979ab6e53a331b StaticDependenciesID=0dd3c32de8eb8361cfca40ccd9be7f7f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:26.6481541Z
+  Time since last request: 0.2214029 seconds.
+  importAddress: GUID: 055d3fd7bd3901042a44bb13f3160e0e - Path: Assets/Creep Horror Creature/Meshes/Creep_mesh.fbx - Importer: PreviewImporter
+Importing 'GUID: 055d3fd7bd3901042a44bb13f3160e0e - Path: Assets/Creep Horror Creature/Meshes/Creep_mesh.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 055d3fd7bd3901042a44bb13f3160e0e' -> (Import Result ID: 'b8bb86a654e7a0f707eea5884ba3b7b1') in 0.070 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e0cf05b95ad275c21a9c48d925d9c36a DependenciesID=0d73d1a8539a083d6a94f9a7503acfa2 StaticDependenciesID=f843f7a9fa57ae3d4e2f701008dd9dc8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 139
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T01:58:27.7568413Z
+  Time since last request: 1.0044781 seconds.
+  importAddress: GUID: f3978c44f7fb36246b698fdea7f77528 - Path: Assets/Creep Horror Creature/Prefabs/Creep3.prefab - Importer: PreviewImporter
+Importing 'GUID: f3978c44f7fb36246b698fdea7f77528 - Path: Assets/Creep Horror Creature/Prefabs/Creep3.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f3978c44f7fb36246b698fdea7f77528' -> (Import Result ID: '8de58d74398ec79b09ab5d5b4ef8f5f5') in 0.076 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f5ed27adcb4879552f85af78e6b51929 DependenciesID=3c70d9762d69968d932b1ba9335d0f49 StaticDependenciesID=c2008260830086491c667b395caaa08c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 527
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 17 unused Assets / (2.7 MB). Loaded Objects now: 6303.
+Memory consumption went from 396.8 MB to 394.0 MB.
+Total: 11.231800 ms (FindLiveObjects: 0.575200 ms CreateObjectMapping: 0.148900 ms MarkObjects: 9.867500 ms  DeleteObjects: 0.430200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
