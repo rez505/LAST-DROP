@@ -59,6 +59,8 @@ Material:
     - _QueueControl: 0
     - _QueueOffset: 2
     - _Scale: 7
+    - _ScreenSpaceReflections: 1
+    - _ScreenSpaceReflectionsContributeTransparent: 1
     - _Speed: 0.1
     - _TwirlStrength: 30
     m_Colors:

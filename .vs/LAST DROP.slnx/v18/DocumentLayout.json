@@ -3,16 +3,12 @@
   "WorkspaceRootPath": "D:\\unity\\LAST DROP\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\last drop\\assets\\script\\enemy\\miniboss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\enemy\\miniboss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\last drop\\assets\\script\\levelsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\levelsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\last drop\\assets\\script\\player\\blockimpact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\player\\blockimpact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\last drop\\assets\\script\\enemy\\boss\\bossai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\enemy\\boss\\bossai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\last drop\\assets\\script\\player\\healsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\player\\healsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\last drop\\assets\\script\\enemy\\enemyai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,12 +19,24 @@
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\last drop\\assets\\script\\healsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\healsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\last drop\\assets\\script\\player\\skill\\skillui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\player\\skill\\skillui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\last drop\\assets\\script\\battlearena.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\battlearena.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\last drop\\assets\\script\\enemy\\miniboss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\enemy\\miniboss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\last drop\\assets\\script\\player\\blockimpact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\player\\blockimpact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\last drop\\assets\\script\\enemy\\boss\\bossai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\enemy\\boss\\bossai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\last drop\\assets\\script\\player\\effect\\ultimateeffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -48,6 +56,10 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lhuan\\Downloads\\DamageNumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\LAST DROP\\Assets\\Script\\HealSystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\HealSystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -62,6 +74,45 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "LevelSystem.cs",
+              "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\LevelSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\LevelSystem.cs",
+              "ToolTip": "D:\\unity\\LAST DROP\\Assets\\Script\\LevelSystem.cs",
+              "RelativeToolTip": "Assets\\Script\\LevelSystem.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAiwPIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T08:11:11.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HealSystem.cs",
+              "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\Player\\HealSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Player\\HealSystem.cs",
+              "ToolTip": "D:\\unity\\LAST DROP\\Assets\\Script\\Player\\HealSystem.cs",
+              "RelativeToolTip": "Assets\\Script\\Player\\HealSystem.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAiwI0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T07:43:46.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SkillUI.cs",
+              "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\Player\\Skill\\SkillUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Player\\Skill\\SkillUI.cs",
+              "ToolTip": "D:\\unity\\LAST DROP\\Assets\\Script\\Player\\Skill\\SkillUI.cs",
+              "RelativeToolTip": "Assets\\Script\\Player\\Skill\\SkillUI.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAiwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T07:43:17.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "MiniBoss.cs",
               "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\Enemy\\MiniBoss.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\Enemy\\MiniBoss.cs",
@@ -74,33 +125,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "BossAI.cs",
-              "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\Enemy\\Boss\\BossAI.cs",
-              "RelativeDocumentMoniker": "Assets\\Script\\Enemy\\Boss\\BossAI.cs",
-              "ToolTip": "D:\\unity\\LAST DROP\\Assets\\Script\\Enemy\\Boss\\BossAI.cs",
-              "RelativeToolTip": "Assets\\Script\\Enemy\\Boss\\BossAI.cs",
-              "ViewState": "AgIAAIUBAAAAAAAAAAAuwKYBAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-28T11:59:28.841Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "HealSystem.cs",
-              "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\HealSystem.cs",
-              "RelativeDocumentMoniker": "Assets\\Script\\HealSystem.cs",
-              "ToolTip": "D:\\unity\\LAST DROP\\Assets\\Script\\HealSystem.cs",
-              "RelativeToolTip": "Assets\\Script\\HealSystem.cs",
-              "ViewState": "AgIAAG8AAAAAAAAAAADwv5AAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-28T03:32:00.588Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "DodgeEffect.cs",
               "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\Player\\Effect\\DodgeEffect.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\Player\\Effect\\DodgeEffect.cs",
@@ -112,7 +137,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
               "Title": "BlockImpact.cs",
               "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\Player\\BlockImpact.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\Player\\BlockImpact.cs",
@@ -120,12 +145,11 @@
               "RelativeToolTip": "Assets\\Script\\Player\\BlockImpact.cs",
               "ViewState": "AgIAAFYAAAAAAAAAAAAAAHQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-28T02:52:45.519Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-28T02:52:45.519Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "BossEffects.cs",
               "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\Enemy\\Boss\\Effects\\BossEffects.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\Enemy\\Boss\\Effects\\BossEffects.cs",
@@ -137,7 +161,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "DamageNumber.cs",
               "DocumentMoniker": "C:\\Users\\lhuan\\Downloads\\DamageNumber.cs",
               "ToolTip": "C:\\Users\\lhuan\\Downloads\\DamageNumber.cs",
@@ -147,46 +171,70 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "BattleArena.cs",
-              "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\BattleArena.cs",
-              "RelativeDocumentMoniker": "Assets\\Script\\BattleArena.cs",
-              "ToolTip": "D:\\unity\\LAST DROP\\Assets\\Script\\BattleArena.cs",
-              "RelativeToolTip": "Assets\\Script\\BattleArena.cs",
-              "ViewState": "AgIAALAAAAAAAAAAAADwv9EAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T13:41:05.485Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "EnemyAI.cs",
               "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\Enemy\\EnemyAI.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\Enemy\\EnemyAI.cs",
               "ToolTip": "D:\\unity\\LAST DROP\\Assets\\Script\\Enemy\\EnemyAI.cs",
               "RelativeToolTip": "Assets\\Script\\Enemy\\EnemyAI.cs",
-              "ViewState": "AgIAAGABAAAAAAAAAADwv4ABAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAF4BAAAAAAAAAAAiwIEBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-24T12:13:48.732Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 14,
+              "Title": "HealSystem.cs",
+              "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\HealSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\HealSystem.cs",
+              "ToolTip": "D:\\unity\\LAST DROP\\Assets\\Script\\HealSystem.cs",
+              "RelativeToolTip": "Assets\\Script\\HealSystem.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAADwv5AAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T03:32:00.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "PlayerController.cs",
               "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\Player\\PlayerController.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\Player\\PlayerController.cs",
               "ToolTip": "D:\\unity\\LAST DROP\\Assets\\Script\\Player\\PlayerController.cs",
               "RelativeToolTip": "Assets\\Script\\Player\\PlayerController.cs",
-              "ViewState": "AgIAAJQCAAAAAAAAAAAuwLMCAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAHECAAAAAAAAAAAiwJQCAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-23T13:14:45.935Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
+              "Title": "BossAI.cs",
+              "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\Enemy\\Boss\\BossAI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Enemy\\Boss\\BossAI.cs",
+              "ToolTip": "D:\\unity\\LAST DROP\\Assets\\Script\\Enemy\\Boss\\BossAI.cs",
+              "RelativeToolTip": "Assets\\Script\\Enemy\\Boss\\BossAI.cs",
+              "ViewState": "AgIAAIUBAAAAAAAAAAAuwKYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T11:59:28.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BattleArena.cs",
+              "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\BattleArena.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\BattleArena.cs",
+              "ToolTip": "D:\\unity\\LAST DROP\\Assets\\Script\\BattleArena.cs",
+              "RelativeToolTip": "Assets\\Script\\BattleArena.cs",
+              "ViewState": "AgIAANIAAAAAAAAAAAAkwPMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T13:41:05.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "UltimateEffect.cs",
               "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\Player\\Effect\\UltimateEffect.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\Player\\Effect\\UltimateEffect.cs",
@@ -198,7 +246,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "CameraController.cs",
               "DocumentMoniker": "D:\\unity\\LAST DROP\\Assets\\Script\\CameraController.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\CameraController.cs",

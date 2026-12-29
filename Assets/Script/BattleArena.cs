@@ -23,6 +23,12 @@ public class BattleArena : MonoBehaviour
     public float miniBossDamage = 1.5f;  // nhân sát thương
     public Color miniBossColor = new Color(1f, 0.75f, 0.2f);
 
+    [Header("Boss của khu này (để trống nếu không có)")]
+    public EnemyAI bossPrefab;
+    public Transform bossPoint;             // chỗ boss xuất hiện, trống = giữa khu
+    public bool bossAfterMinions = true;    // diệt hết quái nhỏ boss mới ra
+    bool bossSpawned;
+
     int miniBossCount;
     int spawned;
     float nextSpawnTime;
@@ -59,7 +65,7 @@ public class BattleArena : MonoBehaviour
         if (state == State.Waiting)
         {
             // Phải vào hẳn bên trong mới đóng tường, tránh kẹt người
-            if ((enemies.Count > 0 || enemyPrefab != null) && Inside(player.position, 1.5f))
+            if ((enemies.Count > 0 || enemyPrefab != null || bossPrefab != null) && Inside(player.position, 1.5f))
             {
                 state = State.Fighting;
                 walls.SetActive(true);
@@ -83,12 +89,40 @@ public class BattleArena : MonoBehaviour
             waiting--;
         }
 
+        if (bossPrefab != null && !bossSpawned)
+        {
+            if (!bossAfterMinions || (active == 0 && waiting == 0))
+            {
+                SpawnBoss();
+                active++;
+            }
+            else waiting++; // boss chưa ra vẫn tính là còn lại
+        }
+
         alive = active + waiting;
         if (alive == 0)
         {
             state = State.Cleared;
             walls.SetActive(false);
         }
+    }
+
+    void SpawnBoss()
+    {
+        Vector3 position = bossPoint != null ? bossPoint.position : transform.position;
+        if (Physics.Raycast(position + Vector3.up * size.y, Vector3.down, out RaycastHit hit,
+                size.y * 2f, ~(1 << 2), QueryTriggerInteraction.Ignore))
+            position = hit.point + Vector3.up * 0.2f;
+
+        // Quay mặt về phía người chơi
+        Vector3 look = player.position - position;
+        look.y = 0;
+        Quaternion rotation = look != Vector3.zero ? Quaternion.LookRotation(look) : Quaternion.identity;
+
+        EnemyAI boss = Instantiate(bossPrefab, position, rotation);
+        boss.detectRange = 100f;
+        enemies.Add(boss);
+        bossSpawned = true;
     }
 
     void Spawn()

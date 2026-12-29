@@ -202,6 +202,7 @@ public class EnemyAI : MonoBehaviour
         {
             PlaySound(dieSound);
             HealSystem.Drop(transform.position);
+            LevelSystem.Gain(maxHealth / 5); // quái càng trâu càng nhiều kinh nghiệm
             StartCoroutine(Die());
         }
         else PlaySound(hurtSound);

@@ -44,7 +44,8 @@ public class SkillUI : MonoBehaviour
         };
         style.normal.textColor = Color.white;
 
-        if (icon != null) GUI.DrawTexture(r, icon, ScaleMode.ScaleToFit);
+        if (icon != null) // chừa viền để thấy nút sáng vàng khi đang dùng
+            GUI.DrawTexture(new Rect(r.x + 5 * s, r.y + 5 * s, r.width - 10 * s, r.height - 10 * s), icon);
         else GUI.Label(r, title, style);
 
         // Lớp tối rút dần và số giây còn lại

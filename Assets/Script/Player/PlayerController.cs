@@ -43,6 +43,9 @@ public class PlayerController : MonoBehaviour
     public float perfectStun = 1f;       // quái bị choáng khi bạn đỡ hoàn hảo
     public float blockAngle = 90f;       // chỉ đỡ phía trước
     [Range(0f, 1f)] public float bossPierce = 0.3f; // phần đòn mạnh của boss xuyên khiên
+    public float ShieldPercent => Time.time < brokenUntil
+        ? 1f - BlockCooldownLeft / blockCooldown : shield / shieldMax;
+    public bool ShieldBroken => Time.time < brokenUntil;
     public float LastPerfectTime { get; private set; } = -100f;
     float shield, brokenUntil, blockStartTime, lastBlockEndTime = -100f;
     bool wasBlocking;
@@ -395,21 +398,6 @@ public class PlayerController : MonoBehaviour
             shield = Mathf.Min(shield + shieldRegen * Time.deltaTime, shieldMax);
     }
 
-    // Thanh độ bền khiên
-    void DrawShieldBar()
-    {
-        float s = Screen.height / 1080f;
-        Rect frame = new Rect(30 * s, 180 * s, 260 * s, 20 * s);
-        GUI.color = new Color(0f, 0f, 0f, 0.7f);
-        GUI.DrawTexture(frame, Texture2D.whiteTexture);
-        bool broken = Time.time < brokenUntil;
-        GUI.color = broken ? Color.gray : new Color(0.3f, 0.7f, 1f);
-        float percent = broken ? 1f - BlockCooldownLeft / blockCooldown : shield / shieldMax;
-        frame.width *= Mathf.Clamp01(percent);
-        GUI.DrawTexture(frame, Texture2D.whiteTexture);
-        GUI.color = Color.white;
-    }
-
     public void Knockback(Vector3 direction)
     {
         if (mode == Mode.Locked) return;
@@ -622,28 +610,9 @@ public class PlayerController : MonoBehaviour
         return Vector3.zero;
     }
 
-    // Vẽ thanh máu ở góc trên bên trái
     void OnGUI()
     {
         DrawStunStars();
-        DrawShieldBar();
-        float scale = Screen.height / 1080f;
-        Rect frame = new Rect(30 * scale, 30 * scale, 400 * scale, 36 * scale);
-        float percent = (float)Health / maxHealth;
-
-        GUI.color = new Color(0f, 0f, 0f, 0.7f);
-        GUI.DrawTexture(frame, Texture2D.whiteTexture);
-        GUI.color = Color.Lerp(Color.red, Color.green, percent);
-        GUI.DrawTexture(new Rect(frame.x, frame.y, frame.width * percent, frame.height), Texture2D.whiteTexture);
-
-        GUI.color = Color.white;
-        var style = new GUIStyle(GUI.skin.label)
-        {
-            alignment = TextAnchor.MiddleCenter,
-            fontSize = Mathf.RoundToInt(24 * scale),
-            fontStyle = FontStyle.Bold
-        };
-        GUI.Label(frame, Health + " / " + maxHealth, style);
     }
 
     void StartAttack()

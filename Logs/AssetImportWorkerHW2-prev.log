@@ -3,7 +3,7 @@ OS: 'Windows 11  (10.0.26200) Professional' Language: 'en' Physical Memory: 1606
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-28T01:58:09Z
+Date: 2026-12-28T11:36:56Z
 
 COMMAND LINE ARGUMENTS:
 D:\unity\6000.7.1f1\Editor\Unity.exe
@@ -17,9 +17,9 @@ D:/unity/LAST DROP
 -logFile
 Logs/AssetImportWorkerHW2.log
 -srvPort
-60682
+63678
 -parentPid
-18344
+2172
 -analyticsCloudUserId
 18968241320057
 -analyticsCloudProjectId
@@ -36,7 +36,7 @@ f45cd443ae31413cecd74cc7c742749672c587fb
 LicenseClient-lhuan
 -noDiagnosticSwitchPersistentStore
 -coreBusinessMetricsProcessGuid
-57967f95aa023a24eb680072a64b68c0
+3ce2a019cd6f2ca4199ff1f53f8f9316
 -job-worker-count
 7
 -background-job-worker-count
@@ -88,14 +88,14 @@ D:/unity/LAST DROP
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [11672]  Target information:
+Player connection [16548]  Target information:
 
-Player connection [11672]  * "[IP] 26.140.238.172 [Port] 0 [Flags] 2 [Guid] 403896280 [EditorId] 403896280 [Version] 1048832 [Id] WindowsEditor(7,ngonnnnvlll) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [16548]  * "[IP] 26.140.238.172 [Port] 0 [Flags] 2 [Guid] 1935296884 [EditorId] 1935296884 [Version] 1048832 [Id] WindowsEditor(7,ngonnnnvlll) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [11672]  * "[IP] 192.168.1.8 [Port] 0 [Flags] 2 [Guid] 403896280 [EditorId] 403896280 [Version] 1048832 [Id] WindowsEditor(7,ngonnnnvlll) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [16548]  * "[IP] 192.168.1.7 [Port] 0 [Flags] 2 [Guid] 1935296884 [EditorId] 1935296884 [Version] 1048832 [Id] WindowsEditor(7,ngonnnnvlll) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [11672] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [11672] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [16548] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [16548] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -113,7 +113,7 @@ Library Redirect Path: Library/
 Active build profile path: `Assets/Settings/Build Profiles/Windows.asset`
 Got setting from build profile YAML, name `m_BuildTarget`, value `19`
 Got setting from build profile YAML, name `m_Subtarget`, value `2`
-Refreshing native plugins compatible for Editor in 7.69 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 6.06 ms, found 3 plugins.
 [Physics::Module] Selected backend (deferred post-plugins).
 [Physics::Module] Name: PhysX
 [Physics::Module] Id: 0xf2b8ea05
@@ -146,13 +146,13 @@ Mono path[0] = 'D:/unity/6000.7.1f1/Editor/Data/Managed'
 Mono path[1] = 'D:/unity/6000.7.1f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'D:/unity/6000.7.1f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'D:/unity/6000.7.1f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56228
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56476
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: D:/unity/6000.7.1f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: D:/unity/6000.7.1f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.004516 seconds.
+Registered in 0.003104 seconds.
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
@@ -161,40 +161,41 @@ Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  1.173 seconds
-Domain Reload Profiling: 2234ms
-	BeginReloadAssembly (202ms)
-	RebuildCommonClasses (7ms)
-	RebuildNativeTypeToScriptingClass (20ms)
-	initialDomainReloadingComplete (101ms)
-	LoadAllAssembliesAndSetupDomain (729ms)
-		LoadAssemblies (200ms)
-		TypeCache.Refresh (382ms)
-			TypeCache.ScanAssembly (355ms)
-		AnalyzeDomain (2ms)
-	FinalizeReload (1174ms)
+- Finished resetting the current domain, in  1.823 seconds
+Domain Reload Profiling: 3220ms
+	BeginReloadAssembly (325ms)
+		CreateAndSetChildDomain (3ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (32ms)
+	initialDomainReloadingComplete (126ms)
+	LoadAllAssembliesAndSetupDomain (903ms)
+		LoadAssemblies (319ms)
+		TypeCache.Refresh (511ms)
+			TypeCache.ScanAssembly (486ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (1825ms)
 		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (3ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (245ms)
-			ProcessInitializeOnLoadAttributes (95ms)
-			ProcessInitializeOnLoadMethodAttributes (359ms)
-	Serialization: 90ms
-		Read: 90ms, 3648414 bytes
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (309ms)
+			ProcessInitializeOnLoadAttributes (136ms)
+			ProcessInitializeOnLoadMethodAttributes (484ms)
+	Serialization: 115ms
+		Read: 115ms, 3648414 bytes
 		Write: 0ms, 0 bytes
 Initializing Unity extensions:
 [Licensing::Module] Connecting to the Unity Licensing Client...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lhuan" at "2026-12-28T01:58:13.9028355Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 17500, path: "D:/unity/6000.7.1f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lhuan" at "2026-12-28T11:37:01.2775127Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 10816, path: "D:/unity/6000.7.1f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              c963e99610664b4c8e968142c1aca13f
-  Correlation Id:          1c93804c14f343df573d57c1237ad5d5
-  External correlation Id: 3059434519327861479
+  Session Id:              4938a07e16794cf29a2f03acf4e6a61a
+  Correlation Id:          41af76e12b9baf8c0171e5db4677ee0b
+  External correlation Id: 6785853703144041279
   Machine Id:              +U+EOuAChkn8Hkspe6OMA9BRs+E=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-lhuan" (connect: 0.00s, validation: 0.01s, handshake: 0.09s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lhuan-notifications" at "2026-12-28T01:58:13.9990396Z"
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-lhuan" (connect: 0.00s, validation: 0.01s, handshake: 0.16s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lhuan-notifications" at "2026-12-28T11:37:01.4440196Z"
 [Licensing::Module] The re-connection attempt was successful.
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -202,8 +203,8 @@ Initializing Unity extensions:
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com:443 after 4 ms: Could not connect to server
 Curl error 7: Failed to connect to cdp.cloud.unity3d.com:443 after 1 ms: Could not connect to server
-Curl error 7: Failed to connect to cdp.cloud.unity3d.com:443 after 0 ms: Could not connect to server
 ========================================================================
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
@@ -246,134 +247,241 @@ Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  1.912 seconds
-Domain Reload Profiling: 3355ms
-	BeginReloadAssembly (291ms)
-		DisableScriptedObjects (21ms)
-		CreateAndSetChildDomain (44ms)
-	RebuildCommonClasses (13ms)
-	RebuildNativeTypeToScriptingClass (18ms)
-	initialDomainReloadingComplete (106ms)
-	LoadAllAssembliesAndSetupDomain (1015ms)
-		LoadAssemblies (426ms)
-		TypeCache.Refresh (288ms)
-			TypeCache.ScanAssembly (265ms)
-		AnalyzeDomain (66ms)
-			BuildScriptInfoCaches (61ms)
-			ResolveRequiredComponents (4ms)
-	FinalizeReload (1913ms)
+- Finished resetting the current domain, in  2.186 seconds
+Domain Reload Profiling: 4093ms
+	BeginReloadAssembly (448ms)
+		DisableScriptedObjects (40ms)
+		CreateAndSetChildDomain (62ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (26ms)
+	initialDomainReloadingComplete (147ms)
+	LoadAllAssembliesAndSetupDomain (1267ms)
+		LoadAssemblies (558ms)
+		TypeCache.Refresh (371ms)
+			TypeCache.ScanAssembly (343ms)
+		AnalyzeDomain (81ms)
+			BuildScriptInfoCaches (75ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (2188ms)
 		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (3ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (147ms)
-			ProcessInitializeOnLoadAttributes (574ms)
-			ProcessInitializeOnLoadMethodAttributes (118ms)
-			AfterProcessingInitializeOnLoad (5ms)
-			EditorAssembliesLoaded (4ms)
-		AwakeInstancesAfterBackupRestoration (38ms)
-	Serialization: 260ms
-		Read: 208ms, 7963245 bytes
-		Write: 51ms, 141312 bytes
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (241ms)
+			ProcessInitializeOnLoadAttributes (605ms)
+			ProcessInitializeOnLoadMethodAttributes (93ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (39ms)
+	Serialization: 393ms
+		Read: 307ms, 7963245 bytes
+		Write: 85ms, 141312 bytes
 AcceleratorClientConnectionCallback - disconnected - :0
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Curl error 7: Failed to connect to config.uca.cloud.unity3d.com:443 after 3 ms: Could not connect to server
 Curl error 7: Failed to connect to config.uca.cloud.unity3d.com:443 after 2 ms: Could not connect to server
-Unloading 5067 unused Assets / (4.5 MB). Loaded Objects now: 6127.
-Memory consumption went from 382.4 MB to 377.9 MB.
-Total: 14.136700 ms (FindLiveObjects: 1.401000 ms CreateObjectMapping: 0.411300 ms MarkObjects: 10.182400 ms  DeleteObjects: 1.919500 ms)
+Curl error 7: Failed to connect to config.uca.cloud.unity3d.com:443 after 1 ms: Could not connect to server
+Unloading 5076 unused Assets / (4.7 MB). Loaded Objects now: 6136.
+Memory consumption went from 377.2 MB to 372.5 MB.
+Total: 14.981600 ms (FindLiveObjects: 1.422200 ms CreateObjectMapping: 0.901900 ms MarkObjects: 10.350600 ms  DeleteObjects: 2.071400 ms)
 
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T01:58:26.2679072Z
-  Time since last request: 58967.24459329999809 seconds.
-  importAddress: GUID: 1eff00a24882aa346bc0c59972ff7f68 - Path: Assets/Creep Horror Creature/Materials/Creep1_mat.mat - Importer: PreviewImporter
-Importing 'GUID: 1eff00a24882aa346bc0c59972ff7f68 - Path: Assets/Creep Horror Creature/Materials/Creep1_mat.mat - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 1eff00a24882aa346bc0c59972ff7f68' -> (Import Result ID: '04e84cf5164be54a6bf75db0dcc16164') in 0.622 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=673e861183b8539a2b1b12a3706de8e7 DependenciesID=15d0beca81fdb056376f83dbd6a3aa13 StaticDependenciesID=76034801abd2badead02d9f06ef07088 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 5
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T01:58:27.7561255Z
-  Time since last request: 0.8384349 seconds.
-  importAddress: GUID: af9f138ca1214ae41beb955d1406704e - Path: Assets/Creep Horror Creature/Prefabs/Creep1.prefab - Importer: PreviewImporter
-Importing 'GUID: af9f138ca1214ae41beb955d1406704e - Path: Assets/Creep Horror Creature/Prefabs/Creep1.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: af9f138ca1214ae41beb955d1406704e' -> (Import Result ID: 'd2a146494a1ead8e05305ccee1ff532f') in 0.122 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f823ee1443767ac9bd73d2a436a74f33 DependenciesID=5bb0a56f48fc1e6ce1a0ca1caffb5841 StaticDependenciesID=881181085fbd92f801efa7e72dbf8e94 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 527
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 4.43 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.506 seconds
+Domain Reload Profiling: 4302ms
+	BeginReloadAssembly (557ms)
+		DisableScriptedObjects (35ms)
+		CreateAndSetChildDomain (98ms)
+	RebuildCommonClasses (26ms)
+	RebuildNativeTypeToScriptingClass (36ms)
+	initialDomainReloadingComplete (173ms)
+	LoadAllAssembliesAndSetupDomain (1003ms)
+		LoadAssemblies (612ms)
+		TypeCache.Refresh (17ms)
+		AnalyzeDomain (10ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (2508ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (7ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (272ms)
+			ProcessInitializeOnLoadAttributes (584ms)
+			ProcessInitializeOnLoadMethodAttributes (103ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (4ms)
+		AwakeInstancesAfterBackupRestoration (71ms)
+	Serialization: 255ms
+		Read: 195ms, 288144 bytes
+		Write: 59ms, 294564 bytes
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 6298.
-Memory consumption went from 390.7 MB to 388.0 MB.
-Total: 13.678300 ms (FindLiveObjects: 0.966000 ms CreateObjectMapping: 0.260600 ms MarkObjects: 11.649700 ms  DeleteObjects: 0.533300 ms)
+Unloading 5073 unused Assets / (5.1 MB). Loaded Objects now: 6138.
+Memory consumption went from 377.2 MB to 372.1 MB.
+Total: 11.717600 ms (FindLiveObjects: 0.645300 ms CreateObjectMapping: 0.393900 ms MarkObjects: 8.582400 ms  DeleteObjects: 1.885500 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-28T01:58:49.6755778Z
-  Time since last request: 21.7637322 seconds.
-  importAddress: GUID: 999c9df1ae9ff0641a8369f4be6b7ed5 - Path: Assets/Prefab/Enemy/Foe_creature.prefab - Importer: PreviewImporter
-Importing 'GUID: 999c9df1ae9ff0641a8369f4be6b7ed5 - Path: Assets/Prefab/Enemy/Foe_creature.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 999c9df1ae9ff0641a8369f4be6b7ed5' -> (Import Result ID: 'bb24bd12dd4fb4f13fb8f4e35642261c') in 0.106 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=081064c01d87f36559807a2cf8995ba3 DependenciesID=e6a053c76d72d7a0b3f8ff80520c5b38 StaticDependenciesID=e6ded1ce3cb9d7d3b66a65731de20488 
+  Time of request: 2026-12-28T11:37:14.558803Z
+  Time since last request: 93697.94952310000372 seconds.
+  importAddress: GUID: 407aa2f65d26a7d4e9fdbb26adab4c2f - Path: Assets/ShopAset/SazenGames/Skeleton/Art/Demo Animator Controllers/BossAnimation.controller - Importer: PreviewImporter
+Importing 'GUID: 407aa2f65d26a7d4e9fdbb26adab4c2f - Path: Assets/ShopAset/SazenGames/Skeleton/Art/Demo Animator Controllers/BossAnimation.controller - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 407aa2f65d26a7d4e9fdbb26adab4c2f' -> (Import Result ID: 'bf3c41abf4f6582a43f5827e3ed1f60e') in 0.044 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=13786bfdf0e839510e280a1e026c48bf DependenciesID=79ae85e6c3d6e443cacde3551607136d StaticDependenciesID=0c20a82a3f1eacd368a531967571c2f4 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 164
+Number of asset objects unloaded after import = 32
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 17 unused Assets / (2.7 MB). Loaded Objects now: 6141.
+Memory consumption went from 367.2 MB to 364.5 MB.
+Total: 7.907800 ms (FindLiveObjects: 0.446600 ms CreateObjectMapping: 0.159900 ms MarkObjects: 6.405800 ms  DeleteObjects: 0.680300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-28T01:58:52.348799Z
-  Time since last request: 2.5466058 seconds.
-  importAddress: GUID: ab09877e2e707104187f6f83e2f62510 - Path: Assets/Settings/DefaultVolumeProfile.asset - Importer: PreviewImporter
-Importing 'GUID: ab09877e2e707104187f6f83e2f62510 - Path: Assets/Settings/DefaultVolumeProfile.asset - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: ab09877e2e707104187f6f83e2f62510' -> (Import Result ID: '368a4b51382f4fbb8126bdee39efbc9c') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4bf0755d833c4bd1c488625513d511a7 DependenciesID=c2a6fc20a64a02c78c7c63c79147334c StaticDependenciesID=de1df7c98381bb08b7c9f0bb1d90525e 
+  Time of request: 2026-12-28T11:37:19.8478957Z
+  Time since last request: 5.2232016 seconds.
+  importAddress: GUID: 407aa2f65d26a7d4e9fdbb26adab4c2f - Path: Assets/ShopAset/SazenGames/Skeleton/Art/Animations/BossAnimation.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 407aa2f65d26a7d4e9fdbb26adab4c2f - Path: Assets/ShopAset/SazenGames/Skeleton/Art/Animations/BossAnimation.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 407aa2f65d26a7d4e9fdbb26adab4c2f' -> (Import Result ID: 'b4f1e054252e575a20d56d0f107ccd48') in 0.083 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7254733c0e9854c9ec996acf29a7d1f9 DependenciesID=f5c9c52b935ea0b34d2e57fa46b045ea StaticDependenciesID=4166113f05119424096ebe2c202dfa54 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
+Number of asset objects unloaded after import = 32
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T11:37:24.0449447Z
+  Time since last request: 4.0961331 seconds.
+  importAddress: GUID: 407aa2f65d26a7d4e9fdbb26adab4c2f - Path: Assets/Prefab/Enemy/Animations/BossAnimation.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 407aa2f65d26a7d4e9fdbb26adab4c2f - Path: Assets/Prefab/Enemy/Animations/BossAnimation.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 407aa2f65d26a7d4e9fdbb26adab4c2f' -> (Import Result ID: 'fc8317d194c350d2735b225c1d16c0c0') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=243c672ddfe9f20ef32b9921c91bfd40 DependenciesID=a595fe8a07478ef11d08188e7628c6db StaticDependenciesID=4166113f05119424096ebe2c202dfa54 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 32
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T11:37:24.0781936Z
+  Time since last request: 0.0026621 seconds.
+  importAddress: GUID: 4e39d77ee1de8bf44b8fa7f887032cbc - Path: Assets/Prefab/Enemy/Animations/Skeleton_spawn.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4e39d77ee1de8bf44b8fa7f887032cbc - Path: Assets/Prefab/Enemy/Animations/Skeleton_spawn.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4e39d77ee1de8bf44b8fa7f887032cbc' -> (Import Result ID: 'b38efb228eb0e93938f28d2b826c857e') in 0.084 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4408481606158788865afebfd0fdce37 DependenciesID=3882fdfdd717448d75d0fd0b1f4c62fe StaticDependenciesID=12759ec4a67d4a81dc8539438e7affc5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 175
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T11:37:24.1842764Z
+  Time since last request: 0.0023654 seconds.
+  importAddress: GUID: 3ac4b674d4829cd40ac63450e95edb99 - Path: Assets/Prefab/Enemy/Animations/Skeleton_underground.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3ac4b674d4829cd40ac63450e95edb99 - Path: Assets/Prefab/Enemy/Animations/Skeleton_underground.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3ac4b674d4829cd40ac63450e95edb99' -> (Import Result ID: 'd6073670e05501012d822347661e0f23') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=60588b2de54c21a44624a86451a07b43 DependenciesID=1e50a454f541d2f9ddfff8277b504c69 StaticDependenciesID=aa524b2ecc92cfb08eb5ef17d288d973 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 175
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T11:37:24.2191083Z
+  Time since last request: 0.0015643 seconds.
+  importAddress: GUID: df23cde223aba7c4480eaceb08ba0e37 - Path: Assets/Prefab/Enemy/Animations/Skeleton_jump.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: df23cde223aba7c4480eaceb08ba0e37 - Path: Assets/Prefab/Enemy/Animations/Skeleton_jump.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: df23cde223aba7c4480eaceb08ba0e37' -> (Import Result ID: '5d7a37628f5c9bc07761e901bbd84818') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2350714b8ff8b588ec7b1a564c3ca0c3 DependenciesID=cd6282d2dc6ff2bbe8fd29d0ee6670e4 StaticDependenciesID=538a22cdc19fa60a7b054ac75045d90f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 175
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T11:37:24.2529721Z
+  Time since last request: 0.002435 seconds.
+  importAddress: GUID: c206cf45441f0484b930f9f870961a03 - Path: Assets/Prefab/Enemy/Animations/Skeleton_walk_forward.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c206cf45441f0484b930f9f870961a03 - Path: Assets/Prefab/Enemy/Animations/Skeleton_walk_forward.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c206cf45441f0484b930f9f870961a03' -> (Import Result ID: '549a03aa47bdc51d083d435d74f4466b') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3bb3cf7ae08fab8186bac11efa89ab6a DependenciesID=2b391d1cba569f84adabbcccbec8db23 StaticDependenciesID=3fb2ae5b8f1714ba5e30808e9bdadb12 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 175
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T11:37:24.2880168Z
+  Time since last request: 0.0014694 seconds.
+  importAddress: GUID: 9b80c92f2b5557e4ea0083600aff1d08 - Path: Assets/Prefab/Enemy/Animations/Skeleton_turn_right_90.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 9b80c92f2b5557e4ea0083600aff1d08 - Path: Assets/Prefab/Enemy/Animations/Skeleton_turn_right_90.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 9b80c92f2b5557e4ea0083600aff1d08' -> (Import Result ID: 'abeea37cd911ec02f38f9aad2fc7eb7c') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=39c7f017ac1ae083797b7981e84fb709 DependenciesID=369b271295ab362813162c4d63d91994 StaticDependenciesID=aac9653a370378665ac02caf40187b75 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 175
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T11:37:24.3216479Z
+  Time since last request: 0.0011305 seconds.
+  importAddress: GUID: 8bd24035d8f904e44926b3852eb7b7ac - Path: Assets/Prefab/Enemy/Animations/RootMotion - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8bd24035d8f904e44926b3852eb7b7ac - Path: Assets/Prefab/Enemy/Animations/RootMotion - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8bd24035d8f904e44926b3852eb7b7ac' -> (Import Result ID: '49bb583c6ba4391ed641182b45d1ba3d') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=14180116a23541e3025378602dd407a3 DependenciesID=17b43552dbbd1a32e542c5ce7a0e2347 StaticDependenciesID=4bdfaddac5cb48a4d27a23932a1494f7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T11:37:24.3457965Z
+  Time since last request: 0.0030929 seconds.
+  importAddress: GUID: 5871b0ab2b25a6c4f8bf68d64700212b - Path: Assets/Prefab/Enemy/Animations/Skeleton_run_forward.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5871b0ab2b25a6c4f8bf68d64700212b - Path: Assets/Prefab/Enemy/Animations/Skeleton_run_forward.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5871b0ab2b25a6c4f8bf68d64700212b' -> (Import Result ID: '607483edff2127d9dea3cd576cf8bf22') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=770f9f7641fc3d9d71c9905a50280042 DependenciesID=d643d5edf7aa295b7a84bb8708e4e16e StaticDependenciesID=316cceac1dd281445b8d5cdeccebc5eb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 175
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T11:37:27.3295472Z
+  Time since last request: 2.9540032 seconds.
+  importAddress: GUID: 0da3bc738e5945644b606f456bab22ca - Path: Assets/Prefab/Enemy/Animations/RootMotion/Skeleton_run_forward_RM.fbx - Importer: PreviewImporter
+Importing 'GUID: 0da3bc738e5945644b606f456bab22ca - Path: Assets/Prefab/Enemy/Animations/RootMotion/Skeleton_run_forward_RM.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0da3bc738e5945644b606f456bab22ca' -> (Import Result ID: '6e9415b1b7f5126bc83d10f0234592a1') in 0.453 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=64208ebb5673b3f1baf2f1b39b18b74b DependenciesID=c3c5ecc524f43c1bee9fd632663cf989 StaticDependenciesID=eb85c52ab35020dcc463c850e2ca8d0a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 175
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T11:37:44.2107208Z
+  Time since last request: 16.4111951 seconds.
+  importAddress: GUID: 0da3bc738e5945644b606f456bab22ca - Path: Assets/ShopAset/RPG Tiny Fantasy Forest PBR/RootMotion/Skeleton_run_forward_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0da3bc738e5945644b606f456bab22ca - Path: Assets/ShopAset/RPG Tiny Fantasy Forest PBR/RootMotion/Skeleton_run_forward_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0da3bc738e5945644b606f456bab22ca' -> (Import Result ID: '60aa3df619d5d2599f1c8fc44a71fae4') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0d1999ced97f47f7ce56e20020bdbbb3 DependenciesID=b0c068584a69ccba6254f9c146bc1729 StaticDependenciesID=ab47cec34744a85be4d25cb5b6629028 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 175
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T11:37:54.4288892Z
+  Time since last request: 10.1744558 seconds.
+  importAddress: GUID: 5827add32c460a441bfd199e8b373547 - Path: Assets/Prefab/Enemy/Skeleton_110.prefab - Importer: PreviewImporter
+Importing 'GUID: 5827add32c460a441bfd199e8b373547 - Path: Assets/Prefab/Enemy/Skeleton_110.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5827add32c460a441bfd199e8b373547' -> (Import Result ID: '2f1d31aae946915330e5fba4fd47800f') in 0.123 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d04fa94fde831314148a8840d4e0c416 DependenciesID=af4944e8b7de9b2b2fce267a5273f895 StaticDependenciesID=7af40f543cb09b85be1c4ea4ec8c5b74 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 571
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T11:37:55.3609767Z
+  Time since last request: 0.7927982 seconds.
+  importAddress: GUID: 5827add32c460a441bfd199e8b373547 - Path: Assets/Prefab/Enemy/Skeleton_110.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5827add32c460a441bfd199e8b373547 - Path: Assets/Prefab/Enemy/Skeleton_110.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5827add32c460a441bfd199e8b373547' -> (Import Result ID: '5df3dfacb88609d4722df0640b7fbb76') in 0.041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4ef5f2ed1c838cdae915e17499aecd81 DependenciesID=8a54bdff3f2f5dabf26d7a6b6c21064b StaticDependenciesID=b423838b6c5850ff8e0653ffb22a43b9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 470
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.06 ms, found 3 plugins.
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5056 unused Assets / (4.5 MB). Loaded Objects now: 6299.
-Memory consumption went from 394.5 MB to 390.1 MB.
-Total: 11.372700 ms (FindLiveObjects: 1.446200 ms CreateObjectMapping: 0.412200 ms MarkObjects: 7.909800 ms  DeleteObjects: 1.413400 ms)
+Unloading 5064 unused Assets / (4.7 MB). Loaded Objects now: 6312.
+Memory consumption went from 382.6 MB to 377.9 MB.
+Total: 20.450000 ms (FindLiveObjects: 1.337500 ms CreateObjectMapping: 0.455400 ms MarkObjects: 16.009900 ms  DeleteObjects: 2.316200 ms)
 
 Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:00:18.4666205Z
-  Time since last request: 86.0945145 seconds.
-  importAddress: GUID: ee97a7d22ceb0aa49a6c3abf09a5a3e5 - Path: Assets/Script/Enemy/BossAI.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: ee97a7d22ceb0aa49a6c3abf09a5a3e5 - Path: Assets/Script/Enemy/BossAI.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: ee97a7d22ceb0aa49a6c3abf09a5a3e5' -> (Import Result ID: '3b06716b564e7f7004847fec131ac9a1') in 0.092 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6c80b1d1cd730fdf49d4d5350901f5d8 DependenciesID=3ba05923d558f48f5ac8f9e4d43f6a06 StaticDependenciesID=324c0bec2e8efdbf81575592ea1ee74b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5056 unused Assets / (5.0 MB). Loaded Objects now: 6299.
-Memory consumption went from 396.1 MB to 391.0 MB.
-Total: 20.072900 ms (FindLiveObjects: 1.246500 ms CreateObjectMapping: 0.468600 ms MarkObjects: 14.943800 ms  DeleteObjects: 3.025400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:00:30.4059874Z
-  Time since last request: 11.823562 seconds.
-  importAddress: GUID: 43444ec4be8044444bf296acd6ccf326 - Path: Assets/Script/Enemy/EnemyAI.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 43444ec4be8044444bf296acd6ccf326 - Path: Assets/Script/Enemy/EnemyAI.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 43444ec4be8044444bf296acd6ccf326' -> (Import Result ID: '7353e8972d8c875dc24c73a95b85fdd4') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a42f746c147bb0f64c01201309c0fd1b DependenciesID=0baf2497df0c49a19c0c76e6fe893597 StaticDependenciesID=6fdb353f39be74c690a04a786d5b6781 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
 [Licensing::Client] Successfully resolved entitlement details
 Begin MonoManager ReloadAssembly
-[Pipeline] Failed to persist console log buffer: Sharing violation on path D:\unity\LAST DROP\Temp\pipeline_console_log.json
 Symbol file LoadedFromMemory is not a mono symbol file
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
@@ -384,46 +492,116 @@ Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  1.886 seconds
-Domain Reload Profiling: 4564ms
-	BeginReloadAssembly (697ms)
-		DisableScriptedObjects (79ms)
-		CreateAndSetChildDomain (158ms)
-	RebuildCommonClasses (21ms)
-	RebuildNativeTypeToScriptingClass (30ms)
-	initialDomainReloadingComplete (169ms)
-	LoadAllAssembliesAndSetupDomain (1760ms)
-		LoadAssemblies (776ms)
+- Finished resetting the current domain, in  1.776 seconds
+Domain Reload Profiling: 3578ms
+	BeginReloadAssembly (472ms)
+		DisableScriptedObjects (51ms)
+		CreateAndSetChildDomain (96ms)
+	RebuildCommonClasses (15ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (129ms)
+	LoadAllAssembliesAndSetupDomain (1160ms)
+		LoadAssemblies (471ms)
+		TypeCache.Refresh (18ms)
+		AnalyzeDomain (333ms)
+			BuildScriptInfoCaches (326ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1778ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (197ms)
+			ProcessInitializeOnLoadAttributes (521ms)
+			ProcessInitializeOnLoadMethodAttributes (93ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (59ms)
+	Serialization: 198ms
+		Read: 160ms, 293491 bytes
+		Write: 38ms, 299920 bytes
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5074 unused Assets / (5.3 MB). Loaded Objects now: 6214.
+Memory consumption went from 398.1 MB to 392.8 MB.
+Total: 10.939600 ms (FindLiveObjects: 0.805000 ms CreateObjectMapping: 0.369600 ms MarkObjects: 7.864600 ms  DeleteObjects: 1.691800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.18 ms, found 3 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5064 unused Assets / (4.9 MB). Loaded Objects now: 6214.
+Memory consumption went from 391.1 MB to 386.2 MB.
+Total: 18.355300 ms (FindLiveObjects: 1.411400 ms CreateObjectMapping: 0.713900 ms MarkObjects: 13.610400 ms  DeleteObjects: 2.286200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.71 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.982 seconds
+Domain Reload Profiling: 4897ms
+	BeginReloadAssembly (682ms)
+		DisableScriptedObjects (51ms)
+		CreateAndSetChildDomain (118ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (36ms)
+	initialDomainReloadingComplete (211ms)
+	LoadAllAssembliesAndSetupDomain (1962ms)
+		LoadAssemblies (761ms)
 		TypeCache.Refresh (33ms)
-		AnalyzeDomain (463ms)
-			BuildScriptInfoCaches (454ms)
-			ResolveRequiredComponents (7ms)
-	FinalizeReload (1888ms)
+		AnalyzeDomain (546ms)
+			BuildScriptInfoCaches (536ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1983ms)
 		SetupLoadedEditorAssemblies (0ms)
 			LogAssemblyErrors (5ms)
-			InitializePlatformSupportModulesInManaged (4ms)
-			BeforeProcessingInitializeOnLoad (275ms)
-			ProcessInitializeOnLoadAttributes (515ms)
-			ProcessInitializeOnLoadMethodAttributes (115ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (213ms)
+			ProcessInitializeOnLoadAttributes (496ms)
+			ProcessInitializeOnLoadMethodAttributes (91ms)
 			AfterProcessingInitializeOnLoad (4ms)
-			EditorAssembliesLoaded (3ms)
-		AwakeInstancesAfterBackupRestoration (57ms)
-	Serialization: 210ms
-		Read: 155ms, 293487 bytes
-		Write: 54ms, 299916 bytes
+		AwakeInstancesAfterBackupRestoration (58ms)
+	Serialization: 263ms
+		Read: 177ms, 293495 bytes
+		Write: 86ms, 299924 bytes
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5066 unused Assets / (5.0 MB). Loaded Objects now: 6201.
-Memory consumption went from 396.6 MB to 391.6 MB.
-Total: 13.297700 ms (FindLiveObjects: 1.142200 ms CreateObjectMapping: 0.350400 ms MarkObjects: 8.850200 ms  DeleteObjects: 2.715100 ms)
+Unloading 5074 unused Assets / (4.2 MB). Loaded Objects now: 6216.
+Memory consumption went from 402.1 MB to 397.9 MB.
+Total: 13.213100 ms (FindLiveObjects: 0.652600 ms CreateObjectMapping: 0.382400 ms MarkObjects: 10.237700 ms  DeleteObjects: 1.726300 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T11:50:29.9507151Z
+  Time since last request: 754.53108559999998 seconds.
+  importAddress: GUID: 9e4571b4e958fd24fbfb5137e6b52f10 - Path: Assets/Script/Player/PlayerController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 9e4571b4e958fd24fbfb5137e6b52f10 - Path: Assets/Script/Player/PlayerController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 9e4571b4e958fd24fbfb5137e6b52f10' -> (Import Result ID: '24c619c9e013b4cfd8c15748c35c03a5') in 0.183 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3878c40694317420bd07eacf4c112cfd DependenciesID=b1d11125d1a626fddc2fe7afef654d39 StaticDependenciesID=51ee146aa561df255e3e1e70285b7fd5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 17 unused Assets / (2.7 MB). Loaded Objects now: 6201.
-Memory consumption went from 386.1 MB to 383.4 MB.
-Total: 7.045200 ms (FindLiveObjects: 0.559100 ms CreateObjectMapping: 0.130600 ms MarkObjects: 5.823800 ms  DeleteObjects: 0.384400 ms)
+Unloading 5064 unused Assets / (4.9 MB). Loaded Objects now: 6216.
+Memory consumption went from 396.4 MB to 391.5 MB.
+Total: 13.979600 ms (FindLiveObjects: 1.112500 ms CreateObjectMapping: 0.358100 ms MarkObjects: 10.646200 ms  DeleteObjects: 1.634500 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
@@ -442,480 +620,436 @@ Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  1.624 seconds
-Domain Reload Profiling: 3290ms
-	BeginReloadAssembly (416ms)
-		DisableScriptedObjects (30ms)
-		CreateAndSetChildDomain (75ms)
+- Finished resetting the current domain, in  2.204 seconds
+Domain Reload Profiling: 4157ms
+	BeginReloadAssembly (447ms)
+		DisableScriptedObjects (33ms)
+		CreateAndSetChildDomain (89ms)
 	RebuildCommonClasses (14ms)
 	RebuildNativeTypeToScriptingClass (21ms)
-	initialDomainReloadingComplete (119ms)
-	LoadAllAssembliesAndSetupDomain (1095ms)
-		LoadAssemblies (438ms)
-		TypeCache.Refresh (17ms)
-		AnalyzeDomain (303ms)
-			BuildScriptInfoCaches (296ms)
-			ResolveRequiredComponents (5ms)
-	FinalizeReload (1625ms)
+	initialDomainReloadingComplete (134ms)
+	LoadAllAssembliesAndSetupDomain (1336ms)
+		LoadAssemblies (475ms)
+		TypeCache.Refresh (21ms)
+		AnalyzeDomain (397ms)
+			BuildScriptInfoCaches (387ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (2205ms)
 		SetupLoadedEditorAssemblies (0ms)
 			LogAssemblyErrors (5ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (176ms)
-			ProcessInitializeOnLoadAttributes (449ms)
-			ProcessInitializeOnLoadMethodAttributes (84ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (394ms)
+			ProcessInitializeOnLoadAttributes (465ms)
+			ProcessInitializeOnLoadMethodAttributes (91ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (55ms)
+	Serialization: 343ms
+		Read: 286ms, 293499 bytes
+		Write: 57ms, 299928 bytes
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5074 unused Assets / (5.2 MB). Loaded Objects now: 6218.
+Memory consumption went from 406.5 MB to 401.3 MB.
+Total: 11.816200 ms (FindLiveObjects: 0.917900 ms CreateObjectMapping: 0.358900 ms MarkObjects: 8.670000 ms  DeleteObjects: 1.631100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5064 unused Assets / (4.4 MB). Loaded Objects now: 6218.
+Memory consumption went from 399.5 MB to 395.2 MB.
+Total: 15.234100 ms (FindLiveObjects: 1.047700 ms CreateObjectMapping: 0.334900 ms MarkObjects: 11.945500 ms  DeleteObjects: 1.633900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T11:59:14.9004494Z
+  Time since last request: 524.73565169999995 seconds.
+  importAddress: GUID: 9e4571b4e958fd24fbfb5137e6b52f10 - Path: Assets/Script/Player/PlayerController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 9e4571b4e958fd24fbfb5137e6b52f10 - Path: Assets/Script/Player/PlayerController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 9e4571b4e958fd24fbfb5137e6b52f10' -> (Import Result ID: '7a0a12524b835606c9bddfe3f21b56d8') in 0.169 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=59f6ef6c83ee86e447d5c76a6fa9788b DependenciesID=a071bb64166f67039f370ebd03502334 StaticDependenciesID=1e4c3f5b17128e27ad3465e1fc7b863c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5064 unused Assets / (4.6 MB). Loaded Objects now: 6218.
+Memory consumption went from 400.7 MB to 396.0 MB.
+Total: 13.168800 ms (FindLiveObjects: 1.230300 ms CreateObjectMapping: 0.444900 ms MarkObjects: 9.398300 ms  DeleteObjects: 1.830000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T11:59:24.3028209Z
+  Time since last request: 9.1970476 seconds.
+  importAddress: GUID: 43444ec4be8044444bf296acd6ccf326 - Path: Assets/Script/Enemy/EnemyAI.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 43444ec4be8044444bf296acd6ccf326 - Path: Assets/Script/Enemy/EnemyAI.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 43444ec4be8044444bf296acd6ccf326' -> (Import Result ID: 'fe0530d6e380f4d7014018790e285a63') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=20b47a4741bf95e02a2efe7623fc0d55 DependenciesID=7badc8016c747736747aa3a4c34db59b StaticDependenciesID=163eb2f40c496a937bbe2f8cf57f93f4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+[Pipeline] Failed to persist console log buffer: Sharing violation on path D:\unity\LAST DROP\Temp\pipeline_console_log.json
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.950 seconds
+Domain Reload Profiling: 5577ms
+	BeginReloadAssembly (792ms)
+		DisableScriptedObjects (56ms)
+		CreateAndSetChildDomain (150ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (38ms)
+	initialDomainReloadingComplete (189ms)
+	LoadAllAssembliesAndSetupDomain (1582ms)
+		LoadAssemblies (672ms)
+		TypeCache.Refresh (28ms)
+		AnalyzeDomain (436ms)
+			BuildScriptInfoCaches (428ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (2953ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (389ms)
+			ProcessInitializeOnLoadAttributes (914ms)
+			ProcessInitializeOnLoadMethodAttributes (168ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (5ms)
+		AwakeInstancesAfterBackupRestoration (107ms)
+	Serialization: 389ms
+		Read: 283ms, 293503 bytes
+		Write: 105ms, 299932 bytes
+Refreshing native plugins compatible for Editor in 2.39 ms, found 3 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5074 unused Assets / (5.2 MB). Loaded Objects now: 6220.
+Memory consumption went from 410.8 MB to 405.6 MB.
+Total: 18.217000 ms (FindLiveObjects: 1.489000 ms CreateObjectMapping: 0.518400 ms MarkObjects: 12.926300 ms  DeleteObjects: 2.941300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+[Pipeline] Failed to persist console log buffer: Sharing violation on path D:\unity\LAST DROP\Temp\pipeline_console_log.json
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.21 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.532 seconds
+Domain Reload Profiling: 4729ms
+	BeginReloadAssembly (609ms)
+		DisableScriptedObjects (41ms)
+		CreateAndSetChildDomain (108ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (30ms)
+	initialDomainReloadingComplete (193ms)
+	LoadAllAssembliesAndSetupDomain (1345ms)
+		LoadAssemblies (620ms)
+		TypeCache.Refresh (23ms)
+		AnalyzeDomain (378ms)
+			BuildScriptInfoCaches (370ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (2534ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			BeforeProcessingInitializeOnLoad (311ms)
+			ProcessInitializeOnLoadAttributes (734ms)
+			ProcessInitializeOnLoadMethodAttributes (132ms)
 			AfterProcessingInitializeOnLoad (4ms)
-		AwakeInstancesAfterBackupRestoration (52ms)
-	Serialization: 208ms
-		Read: 154ms, 293491 bytes
-		Write: 54ms, 299920 bytes
+			EditorAssembliesLoaded (7ms)
+		AwakeInstancesAfterBackupRestoration (91ms)
+	Serialization: 313ms
+		Read: 238ms, 293507 bytes
+		Write: 74ms, 299936 bytes
+Refreshing native plugins compatible for Editor in 2.89 ms, found 3 plugins.
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5068 unused Assets / (4.1 MB). Loaded Objects now: 6205.
-Memory consumption went from 397.1 MB to 393.0 MB.
-Total: 10.402400 ms (FindLiveObjects: 0.909700 ms CreateObjectMapping: 0.353600 ms MarkObjects: 7.362700 ms  DeleteObjects: 1.582900 ms)
+Unloading 5074 unused Assets / (5.4 MB). Loaded Objects now: 6222.
+Memory consumption went from 414.2 MB to 408.8 MB.
+Total: 23.680200 ms (FindLiveObjects: 1.197100 ms CreateObjectMapping: 0.360900 ms MarkObjects: 19.393100 ms  DeleteObjects: 2.470100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5064 unused Assets / (4.6 MB). Loaded Objects now: 6222.
+Memory consumption went from 407.2 MB to 402.6 MB.
+Total: 12.885700 ms (FindLiveObjects: 1.079200 ms CreateObjectMapping: 1.979800 ms MarkObjects: 7.955600 ms  DeleteObjects: 1.633900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T12:00:00.0836423Z
+  Time since last request: 35.7311386 seconds.
+  importAddress: GUID: 0f0baf55650b3ff42861b93286bda467 - Path: Assets/Script/Player/BlockImpact.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0f0baf55650b3ff42861b93286bda467 - Path: Assets/Script/Player/BlockImpact.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0f0baf55650b3ff42861b93286bda467' -> (Import Result ID: '8ba663199c898f6d444c3c80f047eaad') in 0.220 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e2652a495b48163276d2cfec4cb98f3b DependenciesID=add9e80c1f50687e3f6af22a85781f32 StaticDependenciesID=57a22f1f2a4bb10fd7dd979b59232f08 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.003 seconds
+Domain Reload Profiling: 4257ms
+	BeginReloadAssembly (644ms)
+		DisableScriptedObjects (52ms)
+		CreateAndSetChildDomain (125ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (29ms)
+	initialDomainReloadingComplete (161ms)
+	LoadAllAssembliesAndSetupDomain (1401ms)
+		LoadAssemblies (652ms)
+		TypeCache.Refresh (24ms)
+		AnalyzeDomain (371ms)
+			BuildScriptInfoCaches (364ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (2004ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			BeforeProcessingInitializeOnLoad (209ms)
+			ProcessInitializeOnLoadAttributes (519ms)
+			ProcessInitializeOnLoadMethodAttributes (88ms)
+			AfterProcessingInitializeOnLoad (4ms)
+		AwakeInstancesAfterBackupRestoration (58ms)
+	Serialization: 311ms
+		Read: 228ms, 293511 bytes
+		Write: 83ms, 299940 bytes
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5074 unused Assets / (3.9 MB). Loaded Objects now: 6224.
+Memory consumption went from 418.2 MB to 414.3 MB.
+Total: 13.230000 ms (FindLiveObjects: 1.176400 ms CreateObjectMapping: 0.410800 ms MarkObjects: 9.240200 ms  DeleteObjects: 2.161400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5064 unused Assets / (4.6 MB). Loaded Objects now: 6224.
+Memory consumption went from 411.2 MB to 406.6 MB.
+Total: 13.491200 ms (FindLiveObjects: 1.111200 ms CreateObjectMapping: 0.364200 ms MarkObjects: 10.031200 ms  DeleteObjects: 1.736600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.150 seconds
+Domain Reload Profiling: 4639ms
+	BeginReloadAssembly (590ms)
+		DisableScriptedObjects (41ms)
+		CreateAndSetChildDomain (112ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (195ms)
+	LoadAllAssembliesAndSetupDomain (1651ms)
+		LoadAssemblies (647ms)
+		TypeCache.Refresh (29ms)
+		AnalyzeDomain (478ms)
+			BuildScriptInfoCaches (467ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (2152ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (200ms)
+			ProcessInitializeOnLoadAttributes (481ms)
+			ProcessInitializeOnLoadMethodAttributes (82ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (51ms)
+	Serialization: 230ms
+		Read: 163ms, 293515 bytes
+		Write: 66ms, 299944 bytes
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5074 unused Assets / (5.2 MB). Loaded Objects now: 6226.
+Memory consumption went from 422.1 MB to 416.9 MB.
+Total: 10.244200 ms (FindLiveObjects: 0.671300 ms CreateObjectMapping: 0.364600 ms MarkObjects: 7.340600 ms  DeleteObjects: 1.669200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T12:07:59.1172464Z
+  Time since last request: 478.77511900000002 seconds.
+  importAddress: GUID: a9870351532737a459f10ba94ca04749 - Path: Assets/Script/Enemy/MiniBoss.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a9870351532737a459f10ba94ca04749 - Path: Assets/Script/Enemy/MiniBoss.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a9870351532737a459f10ba94ca04749' -> (Import Result ID: 'ae2bf19413a64194255eff2d1d3dd5a9') in 0.147 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e6ec12b2515837de39fdf45e89692c48 DependenciesID=91f2526cf2409669ea0dda0948443961 StaticDependenciesID=953f3e8e2683fe5b0bdaf8491bbb21ff 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5065 unused Assets / (5.1 MB). Loaded Objects now: 6227.
+Memory consumption went from 416.4 MB to 411.3 MB.
+Total: 9.858000 ms (FindLiveObjects: 1.267000 ms CreateObjectMapping: 0.412500 ms MarkObjects: 6.950100 ms  DeleteObjects: 1.070700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-28T12:15:31.3424516Z
+  Time since last request: 452.04843649999998 seconds.
+  importAddress: GUID: f64e94f91131cba46b43bcdc821d7877 - Path: Assets/Script/Enemy/TornadoEffect.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f64e94f91131cba46b43bcdc821d7877 - Path: Assets/Script/Enemy/TornadoEffect.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f64e94f91131cba46b43bcdc821d7877' -> (Import Result ID: 'a8c9e355b8c3537c125e361870dfff4d') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7d346607d0459da46c5eea8ffe4e864d DependenciesID=f5933ea8faf4e1e6264611b1b2c471c2 StaticDependenciesID=521832a56a0d38292ed63fe286640746 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.841 seconds
+Domain Reload Profiling: 3845ms
+	BeginReloadAssembly (726ms)
+		DisableScriptedObjects (60ms)
+		CreateAndSetChildDomain (158ms)
+	RebuildCommonClasses (24ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (148ms)
+	LoadAllAssembliesAndSetupDomain (1080ms)
+		LoadAssemblies (545ms)
+		TypeCache.Refresh (17ms)
+		AnalyzeDomain (281ms)
+			BuildScriptInfoCaches (276ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (1842ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (211ms)
+			ProcessInitializeOnLoadAttributes (521ms)
+			ProcessInitializeOnLoadMethodAttributes (82ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (51ms)
+	Serialization: 307ms
+		Read: 214ms, 293519 bytes
+		Write: 92ms, 299948 bytes
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5075 unused Assets / (4.0 MB). Loaded Objects now: 6229.
+Memory consumption went from 426.1 MB to 422.1 MB.
+Total: 9.939000 ms (FindLiveObjects: 0.607200 ms CreateObjectMapping: 0.366100 ms MarkObjects: 7.187000 ms  DeleteObjects: 1.583100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+[Pipeline] Failed to persist console log buffer: Sharing violation on path D:\unity\LAST DROP\Temp\pipeline_console_log.json
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.145 seconds
+Domain Reload Profiling: 4501ms
+	BeginReloadAssembly (658ms)
+		DisableScriptedObjects (40ms)
+		CreateAndSetChildDomain (148ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (32ms)
+	initialDomainReloadingComplete (173ms)
+	LoadAllAssembliesAndSetupDomain (1469ms)
+		LoadAssemblies (620ms)
+		TypeCache.Refresh (29ms)
+		AnalyzeDomain (406ms)
+			BuildScriptInfoCaches (397ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (2147ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (191ms)
+			ProcessInitializeOnLoadAttributes (505ms)
+			ProcessInitializeOnLoadMethodAttributes (90ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (59ms)
+	Serialization: 347ms
+		Read: 267ms, 293523 bytes
+		Write: 80ms, 299952 bytes
+Refreshing native plugins compatible for Editor in 2.48 ms, found 3 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5075 unused Assets / (3.6 MB). Loaded Objects now: 6231.
+Memory consumption went from 430.0 MB to 426.4 MB.
+Total: 11.696200 ms (FindLiveObjects: 0.984200 ms CreateObjectMapping: 0.393800 ms MarkObjects: 8.437400 ms  DeleteObjects: 1.669100 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 17 unused Assets / (2.7 MB). Loaded Objects now: 6205.
-Memory consumption went from 386.5 MB to 383.8 MB.
-Total: 10.751200 ms (FindLiveObjects: 0.422500 ms CreateObjectMapping: 0.157100 ms MarkObjects: 9.511500 ms  DeleteObjects: 0.466300 ms)
+Unloading 17 unused Assets / (2.7 MB). Loaded Objects now: 6231.
+Memory consumption went from 419.4 MB to 416.8 MB.
+Total: 8.720600 ms (FindLiveObjects: 0.589700 ms CreateObjectMapping: 0.164300 ms MarkObjects: 7.317100 ms  DeleteObjects: 0.454100 ms)
 
 Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:11.2861281Z
-  Time since last request: 100.8087111 seconds.
-  importAddress: GUID: 2f0b74528eb465142b6b069fc7d59346 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/turn left 90.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 2f0b74528eb465142b6b069fc7d59346 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/turn left 90.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 2f0b74528eb465142b6b069fc7d59346' -> (Import Result ID: 'ac57f19dc5f798adcdf5fad8fff7500b') in 0.143 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b85c8995e2526434d8bc28948786016e DependenciesID=6b2f127bd4d28ab4dab4f11772bb4d9f StaticDependenciesID=f8be1eb6c74d0c2a98461f47c2e00b77 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:11.4621858Z
-  Time since last request: 0.0113818 seconds.
-  importAddress: GUID: d7941fc1a9306554a868671b7f1dd096 - Path: Assets/SazenGames - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d7941fc1a9306554a868671b7f1dd096 - Path: Assets/SazenGames - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d7941fc1a9306554a868671b7f1dd096' -> (Import Result ID: '15746f7ce4e2180bb6591d3c126c48e8') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f476ba9921f89d2882657d876e832f06 DependenciesID=9e3974957adf4c6cbb653b6b0a55f518 StaticDependenciesID=88155e149b7031e591dded903f3a2f45 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:11.4997874Z
-  Time since last request: 0.0018594 seconds.
-  importAddress: GUID: 15340e2c8ae3d5b479a50465a6d23485 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/revive.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 15340e2c8ae3d5b479a50465a6d23485 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/revive.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 15340e2c8ae3d5b479a50465a6d23485' -> (Import Result ID: '157e7a9521f9457d244aa9b75bc4342b') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e13557853f00738887f2b07cbfc892a0 DependenciesID=5dd099e7f8400c6863089d69e5d0e9a4 StaticDependenciesID=867118fb1754d69d178597cce76e4529 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:11.5459997Z
-  Time since last request: 0.0011728 seconds.
-  importAddress: GUID: be3776e9bd6e31341b3490a035f6ea50 - Path: Assets/SazenGames/Skeleton/Art/Meshes/Skeleton_Model_110.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: be3776e9bd6e31341b3490a035f6ea50 - Path: Assets/SazenGames/Skeleton/Art/Meshes/Skeleton_Model_110.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: be3776e9bd6e31341b3490a035f6ea50' -> (Import Result ID: '22efd4423cd9dad5c90c8a4b76ed4fdb') in 0.110 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=393ccff66b7a1bab3728f752d7806fb0 DependenciesID=b2929c7ebb07b18ef9d9afd249b87413 StaticDependenciesID=87c8ee4ef0e3066cf813c8a0b21d0111 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 172
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:11.6927313Z
-  Time since last request: 0.0011449 seconds.
-  importAddress: GUID: d0635c5725ebf5c49ba6eee6b99dadb6 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/idle.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d0635c5725ebf5c49ba6eee6b99dadb6 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/idle.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d0635c5725ebf5c49ba6eee6b99dadb6' -> (Import Result ID: '7e21ecb905a111c791263a4c696ae874') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0f1fa0a71c81570384889846c8caa930 DependenciesID=93b513f6467d942683dbd17ed4732fda StaticDependenciesID=d1bbc952b2a43f450adda185b4f95bc9 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 4
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:11.7322667Z
-  Time since last request: 0.0008964 seconds.
-  importAddress: GUID: c255bd0cf5e73c24ba168d2ad159f033 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_idle.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: c255bd0cf5e73c24ba168d2ad159f033 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_idle.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: c255bd0cf5e73c24ba168d2ad159f033' -> (Import Result ID: '129cf816307b5c836e6f47fa31e685d5') in 0.079 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3de6e2ea19baba7ad5bdefed8694d203 DependenciesID=bd2f749e9f4e5fafa14f406f93f4d46b StaticDependenciesID=40f10a4462d7cdfa3feb4355dc78b492 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 175
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:11.8463313Z
-  Time since last request: 0.0003521 seconds.
-  importAddress: GUID: 076a79f37954a1a468ba84af99f838e5 - Path: Assets/SazenGames/Skeleton/Documentation - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 076a79f37954a1a468ba84af99f838e5 - Path: Assets/SazenGames/Skeleton/Documentation - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 076a79f37954a1a468ba84af99f838e5' -> (Import Result ID: 'f29bf41d1a0998e9b17dd3fa873901ab') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5d8928b15c63b34cc505fa5373351fa2 DependenciesID=07543c5490290275de4c02abda4c589c StaticDependenciesID=364a833c4cb6d7e1aaefa82880ca1c1d 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:11.8867417Z
-  Time since last request: 0.0009087 seconds.
-  importAddress: GUID: 096f06d48f5c476418ea81326193470e - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/stab.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 096f06d48f5c476418ea81326193470e - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/stab.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 096f06d48f5c476418ea81326193470e' -> (Import Result ID: 'da73d9f43ada11318ccb1ff725dd853e') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4b02ed2fd489c5182a51080afd3a0339 DependenciesID=cdd96365cb06017cee1fea9e5c5dff0e StaticDependenciesID=71b6233f12d09b7bab226aa0b94bca53 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:11.9335584Z
-  Time since last request: 0.0010074 seconds.
-  importAddress: GUID: 9ad86ec5cb863864eabd6fb0f3fd816c - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_throw_projectiles.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 9ad86ec5cb863864eabd6fb0f3fd816c - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_throw_projectiles.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 9ad86ec5cb863864eabd6fb0f3fd816c' -> (Import Result ID: '56cdd2ad27ecdbf24d657a89e3b3eb68') in 0.042 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b528bd831791ca4884ee0e056728e0e8 DependenciesID=50ea017a8ccb59efe0676ce51c856ec5 StaticDependenciesID=6c673d77bb3842d2a700bcd2ca5eb08e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 175
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.016735Z
-  Time since last request: 0.0004631 seconds.
-  importAddress: GUID: 6409761abef22b94aad2d133acf35727 - Path: Assets/SazenGames/Skeleton/Scripts - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 6409761abef22b94aad2d133acf35727 - Path: Assets/SazenGames/Skeleton/Scripts - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 6409761abef22b94aad2d133acf35727' -> (Import Result ID: 'dc9eb41be03b63091ee18211aadd4c5b') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=845b11358731961767111fe86ed24770 DependenciesID=3cc33588ca411b12bf1b63373605ca14 StaticDependenciesID=6ca9e7dc7e93bc3e917a161163e3a0bd 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.0571411Z
-  Time since last request: 0.0013753 seconds.
-  importAddress: GUID: ed216cf0dd167e44c9dd8739492adfd4 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/jump.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: ed216cf0dd167e44c9dd8739492adfd4 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/jump.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: ed216cf0dd167e44c9dd8739492adfd4' -> (Import Result ID: '8c1dd302d8ce2488d9bdd4b5f80a13b7') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d4d17291af2be61ddeb00e87f951aff2 DependenciesID=f8316d1e2f0f660a85254d88b9acbec2 StaticDependenciesID=208207727f8d2fe6eb04e62867330e42 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.1010235Z
-  Time since last request: 0.0009776 seconds.
-  importAddress: GUID: 3ac4b674d4829cd40ac63450e95edb99 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_underground.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 3ac4b674d4829cd40ac63450e95edb99 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_underground.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 3ac4b674d4829cd40ac63450e95edb99' -> (Import Result ID: '2567aab0ca3e0446ba214bc4c8f69432') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=49349e1ee26e31f77e62a29c0329b738 DependenciesID=6d35c18e71feda28cd23a993b5fb08d8 StaticDependenciesID=aa524b2ecc92cfb08eb5ef17d288d973 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 175
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.1609083Z
-  Time since last request: 0.0015349 seconds.
-  importAddress: GUID: 61b3e3801d56a3f429556c96ea2f07d6 - Path: Assets/SazenGames/Skeleton/Prefabs/Skeleton_110.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 61b3e3801d56a3f429556c96ea2f07d6 - Path: Assets/SazenGames/Skeleton/Prefabs/Skeleton_110.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 61b3e3801d56a3f429556c96ea2f07d6' -> (Import Result ID: 'bb2b1614fa818a9fe475e564ad7a4cdc') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0ddfd55d50d735057bee205e80c0739b DependenciesID=ee64bd61d30bed86af8233359487ceab StaticDependenciesID=578559bd04b32cc6e964b0fc8a0db3ac 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 349
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.2135553Z
-  Time since last request: 0.0003946 seconds.
-  importAddress: GUID: 7dd7a7496197d5840a691bf704fb4ab8 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/walk RM.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 7dd7a7496197d5840a691bf704fb4ab8 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/walk RM.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 7dd7a7496197d5840a691bf704fb4ab8' -> (Import Result ID: '6b8f6f6ed90a50593cdaf9fd5410a82f') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8dcbf171ef4d0ad30aec9f1f16d32e6a DependenciesID=97dc3b14f98a0d3dd18ff17c94948358 StaticDependenciesID=cef065e4df7f7714b6a5b37cfe77df07 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.2612685Z
-  Time since last request: 0.0008835 seconds.
-  importAddress: GUID: 14a24388f7e985f4688e5e8f06f5f30a - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/spawn.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 14a24388f7e985f4688e5e8f06f5f30a - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/spawn.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 14a24388f7e985f4688e5e8f06f5f30a' -> (Import Result ID: '8421d5d7fa332b9f18f2b42438c614e8') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=37d675032e366b48a1e9035fd71cbfe2 DependenciesID=dbfed8811fd3ad6849b305356a885e4f StaticDependenciesID=d1b559ea07e287847d5e513ea9d3a11b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.3055936Z
-  Time since last request: 0.0009626 seconds.
-  importAddress: GUID: 24105ef0411bc4345876bafa55248028 - Path: Assets/SazenGames/Skeleton/Art/Textures/Falchion_Texture.psd - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 24105ef0411bc4345876bafa55248028 - Path: Assets/SazenGames/Skeleton/Art/Textures/Falchion_Texture.psd - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 24105ef0411bc4345876bafa55248028' -> (Import Result ID: 'df4ccff8f871d01fbca48c823aa18264') in 0.070 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=57fb40e00ed1049a6395c3425e6df09f DependenciesID=c784c6161c45e02dbcf814879cdfc793 StaticDependenciesID=0a87f26c9d9604d672c8d17e37da6952 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.4088128Z
-  Time since last request: 0.0015022 seconds.
-  importAddress: GUID: 7107e8e3228a3504f96167a4314fa2fb - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_take_damage.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 7107e8e3228a3504f96167a4314fa2fb - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_take_damage.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 7107e8e3228a3504f96167a4314fa2fb' -> (Import Result ID: '1f22588accc8f2698e1c5141f78e9b4d') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4122cfbe9a83a974cbefcdb048d50786 DependenciesID=40be7556770c6eb2fe091ab83c85f8b6 StaticDependenciesID=837f21101034e91f89e3b07aabd02b8e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 175
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.4790488Z
-  Time since last request: 0.0011799 seconds.
-  importAddress: GUID: e21b0b2125aad7d4b812953b874cd974 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_slash02.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: e21b0b2125aad7d4b812953b874cd974 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_slash02.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: e21b0b2125aad7d4b812953b874cd974' -> (Import Result ID: '86f9af98c2e97db8c81bb456fea87357') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=79944017ef5477eb1ef380933c9d3360 DependenciesID=e64dbd9bf1a064df68316e15af1f33d2 StaticDependenciesID=e96d3e18cb432ad50b7d199c58c8025a 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 175
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.5384958Z
-  Time since last request: 0.0013942 seconds.
-  importAddress: GUID: 3b9ff8ae2aca47242a1abf196e76acf4 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/walk.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 3b9ff8ae2aca47242a1abf196e76acf4 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/walk.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 3b9ff8ae2aca47242a1abf196e76acf4' -> (Import Result ID: 'ec9f9d7b0bc69db8acbc64fa36b4fef5') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=204cc294397db66d3cd0e6c8d2603951 DependenciesID=f5589f4be80c60d04603d57763e63a9f StaticDependenciesID=7545ecc62b54858a2b47304e1b5831fb 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.5828188Z
-  Time since last request: 0.0007548 seconds.
-  importAddress: GUID: 08dd7177e3a632849ad683f0f14a7fa6 - Path: Assets/SazenGames/Skeleton/Demo - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 08dd7177e3a632849ad683f0f14a7fa6 - Path: Assets/SazenGames/Skeleton/Demo - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 08dd7177e3a632849ad683f0f14a7fa6' -> (Import Result ID: 'e0e0fb5fdf91160c5494d77cf1112be9') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1065fcc6701e78b6c4173d2e33b4a2fe DependenciesID=9cc4529c191c5394918b638d3de609e6 StaticDependenciesID=daa4b36b3153993eb7f3c2c6410c44bf 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.6204839Z
-  Time since last request: 0.0026046 seconds.
-  importAddress: GUID: c44bf825bd7b3de40940f5d0ab25bf5e - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/fall.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: c44bf825bd7b3de40940f5d0ab25bf5e - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/fall.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: c44bf825bd7b3de40940f5d0ab25bf5e' -> (Import Result ID: '3ae2b4d09687cb6e6883aeaf73ad6d44') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55c4ef277662ccd5193baf9ef6dea17e DependenciesID=0105bb30a55e9fdd071bf8066a06aed4 StaticDependenciesID=71df3e62b58ee28ff0efd56d605bc97a 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.6722526Z
-  Time since last request: 0.0011231 seconds.
-  importAddress: GUID: 398f527b9e636b94f990e42452ea8dc5 - Path: Assets/SazenGames/Skeleton/Art/Animations - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 398f527b9e636b94f990e42452ea8dc5 - Path: Assets/SazenGames/Skeleton/Art/Animations - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 398f527b9e636b94f990e42452ea8dc5' -> (Import Result ID: 'fb5c4c069f07ebdfa90a1efdb82a152e') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d03ab8e519cc1f6bcb8fa5c7379f57d9 DependenciesID=582e5197b0a8071558b21d6bab87df41 StaticDependenciesID=aa1a3a01599089f6543c572c1912f748 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.7158947Z
-  Time since last request: 0.0015648 seconds.
-  importAddress: GUID: b3175ff2052d36d449f784bb41bf92f2 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_fall.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: b3175ff2052d36d449f784bb41bf92f2 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_fall.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: b3175ff2052d36d449f784bb41bf92f2' -> (Import Result ID: 'b82caa33e1493f3ebf505c452041498f') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=68c7e9e76434659e1ff2e0a6a7df65a6 DependenciesID=2c3983adf8193e1ee31c4b03614c2da2 StaticDependenciesID=53ab99203fb4a5d57a82f5b0d53e8d46 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 175
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.7804007Z
-  Time since last request: 0.0012281 seconds.
-  importAddress: GUID: 0f81c45f8fa2f8e4a8d7b918f0329b89 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_turn_left_90.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 0f81c45f8fa2f8e4a8d7b918f0329b89 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_turn_left_90.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 0f81c45f8fa2f8e4a8d7b918f0329b89' -> (Import Result ID: '9cbdb33724b89204a645b1fba21e63ac') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2ec8cdcd7bfb5cc1aa5eb78345867593 DependenciesID=6bc542e6686a9acf614eb6909b4ec5fd StaticDependenciesID=ddefca859781609a970cb1d56c55faaf 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 175
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.8432844Z
-  Time since last request: 0.0010466 seconds.
-  importAddress: GUID: bdc4392bafa793e44abbad15c93185a7 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/take damage.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: bdc4392bafa793e44abbad15c93185a7 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/take damage.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: bdc4392bafa793e44abbad15c93185a7' -> (Import Result ID: '08e3fef07be2fc9edb100d2dd4101488') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=432a0d3eae81962f14b3cf2702a4b73d DependenciesID=cfff7fd9ad61005f0770b4be4d880824 StaticDependenciesID=d3d5e21cf7a2f947b6dc5e7048eb2c3b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.8874158Z
-  Time since last request: 0.0007956 seconds.
-  importAddress: GUID: 21a998651bdf326429e37004e170b7d4 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_slash01.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 21a998651bdf326429e37004e170b7d4 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_slash01.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 21a998651bdf326429e37004e170b7d4' -> (Import Result ID: '2ff0ec3e033ca65b838973b1c5970560') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eb8a38e5272ddf5def32644f076b0a7b DependenciesID=4a62291c16ffc8243be2568610b5b7e9 StaticDependenciesID=21dbc26f8008fb744fe3376c4671cbf5 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 175
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.9447964Z
-  Time since last request: 0.0011243 seconds.
-  importAddress: GUID: ba9818ead348721478e164e89ef89f76 - Path: Assets/SazenGames/Skeleton/Art/Materials/Falchion_Mat.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: ba9818ead348721478e164e89ef89f76 - Path: Assets/SazenGames/Skeleton/Art/Materials/Falchion_Mat.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: ba9818ead348721478e164e89ef89f76' -> (Import Result ID: '03b20d095551e3bdb75bd760fde7792e') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c200782c14a2f7783d9bbf0088ac9cbb DependenciesID=d76e642ad895500f738b1856dd1d6cd5 StaticDependenciesID=47d73c4e094c1f9666adfc58c4e134e4 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:12.9844221Z
-  Time since last request: 0.0020459 seconds.
-  importAddress: GUID: 3eefb1fce571e3246ac829b90302672d - Path: Assets/SazenGames/Skeleton/Demo/Demo.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 3eefb1fce571e3246ac829b90302672d - Path: Assets/SazenGames/Skeleton/Demo/Demo.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 3eefb1fce571e3246ac829b90302672d' -> (Import Result ID: '8a1772d3d508261156e0b907f0c6db6a') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8eecc402e352a34dcc256103a346915c DependenciesID=cb7f327d816e88fc43cffc61502d6aba StaticDependenciesID=45f90ac06515765475cbb412aa295b07 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:13.0342963Z
-  Time since last request: 0.0013926 seconds.
-  importAddress: GUID: e0964a86e58371546a7538cdefa1b62f - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/slash01.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: e0964a86e58371546a7538cdefa1b62f - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/slash01.overrideController - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: e0964a86e58371546a7538cdefa1b62f' -> (Import Result ID: 'b06ced7e78e95c75d130c091df1f5afc') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=74f98ae0c72708b5e1beb7f98dce8299 DependenciesID=e0dfa581b9a71380ec9c31bd757849a6 StaticDependenciesID=16bde63b3debf004e1837cbb2e3ed2fe 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:13.0853366Z
-  Time since last request: 0.0005781 seconds.
-  importAddress: GUID: 0da3bc738e5945644b606f456bab22ca - Path: Assets/SazenGames/Skeleton/Art/Animations/RootMotion/Skeleton_run_forward_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 0da3bc738e5945644b606f456bab22ca - Path: Assets/SazenGames/Skeleton/Art/Animations/RootMotion/Skeleton_run_forward_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 0da3bc738e5945644b606f456bab22ca' -> (Import Result ID: '7fd5beea3fe5ef0a402daeaf4bede52b') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=286e968a1b1aa4a71ad6edeeb0979a43 DependenciesID=f18d96197d4026bbe61f911287c764b2 StaticDependenciesID=ab47cec34744a85be4d25cb5b6629028 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 175
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:13.1505512Z
-  Time since last request: 0.0009225 seconds.
-  importAddress: GUID: 8bd24035d8f904e44926b3852eb7b7ac - Path: Assets/SazenGames/Skeleton/Art/Animations/RootMotion - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 8bd24035d8f904e44926b3852eb7b7ac - Path: Assets/SazenGames/Skeleton/Art/Animations/RootMotion - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 8bd24035d8f904e44926b3852eb7b7ac' -> (Import Result ID: '497eb07a65991a9845c7637813e0c3da') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4af5bfa4f779e3f7c83ab46d1ac611c0 DependenciesID=ab376c32dd76a00244375e30164f6419 StaticDependenciesID=4bdfaddac5cb48a4d27a23932a1494f7 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:13.1959491Z
-  Time since last request: 0.0016071 seconds.
-  importAddress: GUID: 13251fa65556cef4baa8a6aa88b9203f - Path: Assets/SazenGames/Skeleton/Prefabs/Falchion_01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 13251fa65556cef4baa8a6aa88b9203f - Path: Assets/SazenGames/Skeleton/Prefabs/Falchion_01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 13251fa65556cef4baa8a6aa88b9203f' -> (Import Result ID: '53cba4ec7f8eca5e80938a408c64ac00') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=021cc6633e3d55b0e52ab5200551469b DependenciesID=2e1c1b5e99d69cb217e25765eecabb09 StaticDependenciesID=59d601aaa46ae821f3f4eefbe0068f33 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 14
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:02:44.7428885Z
-  Time since last request: 31.4751938 seconds.
-  importAddress: GUID: 61b3e3801d56a3f429556c96ea2f07d6 - Path: Assets/SazenGames/Skeleton/Prefabs/Skeleton_110.prefab - Importer: PreviewImporter
-Importing 'GUID: 61b3e3801d56a3f429556c96ea2f07d6 - Path: Assets/SazenGames/Skeleton/Prefabs/Skeleton_110.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 61b3e3801d56a3f429556c96ea2f07d6' -> (Import Result ID: '3f1a7f1ade106a0e297061fe38558e52') in 0.507 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=74cfa239fcfdb67b2ef1c069f903b85b DependenciesID=656a9f00e7dccd3668606ed9d9a4d65c StaticDependenciesID=1579c6048f417bda35a9e798f6033a34 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 368
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:03:09.0775212Z
-  Time since last request: 23.8076944 seconds.
-  importAddress: GUID: b3175ff2052d36d449f784bb41bf92f2 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_fall.fbx - Importer: PreviewImporter
-Importing 'GUID: b3175ff2052d36d449f784bb41bf92f2 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_fall.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: b3175ff2052d36d449f784bb41bf92f2' -> (Import Result ID: 'f5bf91694f7b5b71aaa3171b955e76bb') in 0.097 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55973ecb2a5502de05e68d8edce7887c DependenciesID=22a1b111e110becbf7638ceff185b118 StaticDependenciesID=62652feaa8dbb5aa6f36508bfd20baee 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 175
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:03:09.1953445Z
-  Time since last request: 0.000034 seconds.
-  importAddress: GUID: 86a91506aa2b93c489463253cfac6e49 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_scream.fbx - Importer: PreviewImporter
-Importing 'GUID: 86a91506aa2b93c489463253cfac6e49 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_scream.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 86a91506aa2b93c489463253cfac6e49' -> (Import Result ID: 'db77f993cb1a0f351154118b3faa5ebe') in 0.063 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4feff3a1cb37c134c65938b0034e6636 DependenciesID=e09a88a02ff992ef7327d5298e5416e5 StaticDependenciesID=a93becb190138c0fe90a72623c35ab1a 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 175
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:03:09.2870895Z
-  Time since last request: 0.0034504 seconds.
-  importAddress: GUID: e21b0b2125aad7d4b812953b874cd974 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_slash02.fbx - Importer: PreviewImporter
-Importing 'GUID: e21b0b2125aad7d4b812953b874cd974 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_slash02.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: e21b0b2125aad7d4b812953b874cd974' -> (Import Result ID: 'b6c59067a86f7b47c975e33db48603af') in 0.055 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eb6237e02b39dafcab6aff1d8a719de7 DependenciesID=a5df304f997fb0708050bce9fc53f235 StaticDependenciesID=497f91fd344bfab71b0fba1ce495d2f8 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 175
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:03:09.3697478Z
-  Time since last request: 0.0024217 seconds.
-  importAddress: GUID: 4e39d77ee1de8bf44b8fa7f887032cbc - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_spawn.fbx - Importer: PreviewImporter
-Importing 'GUID: 4e39d77ee1de8bf44b8fa7f887032cbc - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_spawn.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 4e39d77ee1de8bf44b8fa7f887032cbc' -> (Import Result ID: 'f6cc2d8cbecf1a85fb8cf3553dbfd56b') in 0.055 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=808cfd2a5088ad11bfd91dfe58691998 DependenciesID=7102fb6da7331ca57be877e114144989 StaticDependenciesID=a690a6b27ec34cc40fc0db4460119002 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 175
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:03:10.130393Z
-  Time since last request: 0.678894 seconds.
-  importAddress: GUID: 7107e8e3228a3504f96167a4314fa2fb - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_take_damage.fbx - Importer: PreviewImporter
-Importing 'GUID: 7107e8e3228a3504f96167a4314fa2fb - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_take_damage.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 7107e8e3228a3504f96167a4314fa2fb' -> (Import Result ID: 'f36364566eed733f58e3d7622c674fb7') in 0.050 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=96de2fe24b4b127e6815cb678ab76242 DependenciesID=7c2083d36afe8b6b39e22e1a499655a1 StaticDependenciesID=76378173480606b3ec3926f30bbb57df 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 175
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:03:10.2005023Z
-  Time since last request: 0.002556 seconds.
-  importAddress: GUID: 9b80c92f2b5557e4ea0083600aff1d08 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_turn_right_90.fbx - Importer: PreviewImporter
-Importing 'GUID: 9b80c92f2b5557e4ea0083600aff1d08 - Path: Assets/SazenGames/Skeleton/Art/Animations/Skeleton_turn_right_90.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 9b80c92f2b5557e4ea0083600aff1d08' -> (Import Result ID: 'bd77fe2a9616800783434c58af186ea0') in 0.060 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8e27052fb6c3c0abfd009a4daa1b3fdf DependenciesID=2a5d9372472a5f71c923a1a911e6ba5c StaticDependenciesID=7384eb09087846847ff25f360c8c02b5 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 175
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:03:31.4543544Z
-  Time since last request: 21.1671106 seconds.
-  importAddress: GUID: c44bf825bd7b3de40940f5d0ab25bf5e - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/fall.overrideController - Importer: PreviewImporter
-Importing 'GUID: c44bf825bd7b3de40940f5d0ab25bf5e - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/fall.overrideController - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: c44bf825bd7b3de40940f5d0ab25bf5e' -> (Import Result ID: '9cbe320f911795233433eec22b466994') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3dfb0e5120fdcbbc8553ddf90e57229e DependenciesID=3ce470a345cf1786a263a1abe0cbfeab StaticDependenciesID=54b8e6a9a136131e796c7329163f030f 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:03:31.478699Z
-  Time since last request: 0.0004346 seconds.
-  importAddress: GUID: 7ca9bb784d3bca848a203c3a9d0eaf9f - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/scream.overrideController - Importer: PreviewImporter
-Importing 'GUID: 7ca9bb784d3bca848a203c3a9d0eaf9f - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/scream.overrideController - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 7ca9bb784d3bca848a203c3a9d0eaf9f' -> (Import Result ID: '3d27545b072b0a832cd92668af478158') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=95256d1baefecc49e77b1badf45cb66d DependenciesID=b4c464cf508c3dfbfdc5dd93abab7c10 StaticDependenciesID=9f0995c31a613dfca0c1927a487d3915 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:03:31.5049251Z
-  Time since last request: 0.0015917 seconds.
-  importAddress: GUID: c36a95148ee8ecc4eb4d8f1b22de6c6f - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/slash02.overrideController - Importer: PreviewImporter
-Importing 'GUID: c36a95148ee8ecc4eb4d8f1b22de6c6f - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/slash02.overrideController - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: c36a95148ee8ecc4eb4d8f1b22de6c6f' -> (Import Result ID: '05ac360c86e4dd10ca668b58b3f135b7') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bcf42e61bba709a82ea4ec23aa821d64 DependenciesID=0f7ae54e6d835de7494f10865a848ff4 StaticDependenciesID=49f38661e89ee08016687cda8ee88128 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:03:32.1637788Z
-  Time since last request: 0.6401927 seconds.
-  importAddress: GUID: bdc4392bafa793e44abbad15c93185a7 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/take damage.overrideController - Importer: PreviewImporter
-Importing 'GUID: bdc4392bafa793e44abbad15c93185a7 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/take damage.overrideController - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: bdc4392bafa793e44abbad15c93185a7' -> (Import Result ID: 'c045b6889a168030019e812a64053457') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8fed5db219625102f9137f50718a4697 DependenciesID=621e78179d39aee4d370a88c38b752bd StaticDependenciesID=4b1c2a5ef446d7bbed63e45aa872510e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:03:32.1887921Z
-  Time since last request: 0.0039768 seconds.
-  importAddress: GUID: 2f0b74528eb465142b6b069fc7d59346 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/turn left 90.overrideController - Importer: PreviewImporter
-Importing 'GUID: 2f0b74528eb465142b6b069fc7d59346 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/turn left 90.overrideController - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 2f0b74528eb465142b6b069fc7d59346' -> (Import Result ID: '145e8e047a9be9ed249def9c37be8e3d') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dd161a78d3d8feecfcf8c9e2d872a290 DependenciesID=4acce5a9bae17eca3f911882a3a231ab StaticDependenciesID=4b13e285ee87cd584483aeb55a8697f4 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:03:32.2153889Z
-  Time since last request: 0.0029196 seconds.
-  importAddress: GUID: 271ff7ea623d7174aac2da45c303fb39 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/underground.overrideController - Importer: PreviewImporter
-Importing 'GUID: 271ff7ea623d7174aac2da45c303fb39 - Path: Assets/SazenGames/Skeleton/Art/Demo Animator Controllers/underground.overrideController - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 271ff7ea623d7174aac2da45c303fb39' -> (Import Result ID: 'ab27b1ab05ec1cb48e1a0215e07d3c3a') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e02aaffdf1badb8a76a01ada0b3bf244 DependenciesID=5c0102d254cb46fb2396444582622c86 StaticDependenciesID=1803981e95d51534e82ae74c3debf68e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:03:34.6357732Z
-  Time since last request: 2.3985673 seconds.
-  importAddress: GUID: c25aacc7ee71ac54c8f3332e3578f45c - Path: Assets/SazenGames/Skeleton/Art/Materials/Skeleton_Mat.mat - Importer: PreviewImporter
-Importing 'GUID: c25aacc7ee71ac54c8f3332e3578f45c - Path: Assets/SazenGames/Skeleton/Art/Materials/Skeleton_Mat.mat - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: c25aacc7ee71ac54c8f3332e3578f45c' -> (Import Result ID: 'dbaf699cf237998362ab376eed0ae8f7') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7d1992c9ec4d3732b9bc78d007c2d56f DependenciesID=81a4360de1b47ce3b062d0af36ec8018 StaticDependenciesID=d979a221ea5b6f816bce81d50e13d63b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 4
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-28T02:03:35.1873127Z
-  Time since last request: 0.5098315 seconds.
-  importAddress: GUID: be3776e9bd6e31341b3490a035f6ea50 - Path: Assets/SazenGames/Skeleton/Art/Meshes/Skeleton_Model_110.fbx - Importer: PreviewImporter
-Importing 'GUID: be3776e9bd6e31341b3490a035f6ea50 - Path: Assets/SazenGames/Skeleton/Art/Meshes/Skeleton_Model_110.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: be3776e9bd6e31341b3490a035f6ea50' -> (Import Result ID: '830b532cec5018994c1f5bd35c9c20cd') in 0.043 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=98e237e8f6e5de0a06e22bd13b312bff DependenciesID=57eaa5f6f90670712ceb1bfb9a60c3ad StaticDependenciesID=350598c14f5e744dd3ecf55fb17c938a 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 176
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 17 unused Assets / (2.7 MB). Loaded Objects now: 6333.
-Memory consumption went from 404.2 MB to 401.5 MB.
-Total: 11.956900 ms (FindLiveObjects: 0.828000 ms CreateObjectMapping: 0.171900 ms MarkObjects: 10.299800 ms  DeleteObjects: 0.447900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+Editor requested this worker to shutdown with reason: Editor is closing down
 AcceleratorClientConnectionCallback - disconnected - :0
 AssetImportWorker is now disconnected from the server
 Process exiting
