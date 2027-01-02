@@ -1,2 +1,6 @@
 [Ll]ibrary/echo [Tt]emp/echo [Oo]bj/echo [Ll]ogs/echo [Uu]serSettings/echo .vs/echo [Bb]uild/echo [Bb]uilds/
 Library/
+.vs/
+Logs/
+UserSettings/
+Temp/

@@ -5,12 +5,17 @@ using UnityEngine;
 [RequireComponent(typeof(PlayerController))]
 public class UltimateEffect : MonoBehaviour
 {
-    public string skillName = "Five-Leaf Camellia";
+    public string skillName = "NGŨ LIÊN TRẢM";
     public Color mainColor = new Color(1f, 0.75f, 0.15f, 1f);
     public Color secondColor = new Color(1f, 0.25f, 0.05f, 1f);
     public float power = 1f;       // to nhỏ của hiệu ứng
     public float shake = 1f;       // 0 = không rung
     public bool slowMotion = true;
+
+    [Header("Tiếng nổ nhát cuối")]
+    public AudioClip explosionSound;
+    [Range(0f, 1f)] public float explosionVolume = 0.9f;
+    AudioSource audioSource;
 
     PlayerController player;
     Material material;
@@ -24,6 +29,8 @@ public class UltimateEffect : MonoBehaviour
         player = GetComponent<PlayerController>();
         material = new Material(Shader.Find("Sprites/Default"));
         cam = Camera.main;
+        audioSource = gameObject.AddComponent<AudioSource>();
+        audioSource.playOnAwake = false;
         if (cam != null) baseFov = cam.fieldOfView;
     }
 
@@ -46,7 +53,7 @@ public class UltimateEffect : MonoBehaviour
         }
 
         // Tối màn hình, chớp trắng, phóng to thu nhỏ camera
-        darkness = Mathf.MoveTowards(darkness, titleTime < 0.3f ? 0.3f : 0f, Time.unscaledDeltaTime * 2f);
+        darkness = Mathf.MoveTowards(darkness, titleTime < 0.3f ? 0.2f : 0f, Time.unscaledDeltaTime * 2f);
         whiteFlash = Mathf.MoveTowards(whiteFlash, 0f, Time.unscaledDeltaTime * 3f);
         fovKick = Mathf.Lerp(fovKick, 0f, Time.unscaledDeltaTime * 6f);
         titleTime += Time.unscaledDeltaTime;
@@ -83,10 +90,10 @@ public class UltimateEffect : MonoBehaviour
             Color.white, 0.22f));
 
         Vector3 impact = center + transform.forward * 1.5f;
-        for (int i = 0; i < 25; i++)
+        for (int i = 0; i < 12; i++)
             Spark(impact, Random.onUnitSphere * Random.Range(4f, 9f), 0.3f);
         StartCoroutine(Glow(impact, color, 6f, 0.15f));
-        CameraController.Shake(0.15f * shake);
+        CameraController.Shake(0.08f * shake);
         fovKick = -5f;
     }
 
@@ -96,39 +103,39 @@ public class UltimateEffect : MonoBehaviour
         Vector3 center = transform.position + Vector3.up * 0.8f;
         Vector3 impact = transform.position + transform.forward * 1.8f;
 
-        foreach (float tilt in new[] { 45f, -45f, 90f })
+        foreach (float tilt in new[] { 40f, -40f })
         {
             Quaternion rotation = transform.rotation * Quaternion.Euler(0, 0, tilt);
-            StartCoroutine(Sweep(center, rotation, 130f, -130f, 4f * power, 2f * power, mainColor, 0.5f));
-            StartCoroutine(Sweep(center, rotation, 130f, -130f, 4.1f * power, 0.6f * power, Color.white, 0.4f));
+            StartCoroutine(Sweep(center, rotation, 130f, -130f, 3.1f * power, 1.3f * power, mainColor, 0.4f));
+            StartCoroutine(Sweep(center, rotation, 130f, -130f, 3.15f * power, 0.35f * power, Color.white, 0.3f));
         }
 
         Vector3 ground = impact + Vector3.up * 0.15f;
-        StartCoroutine(Ring(ground, 6f * power, 0.8f, mainColor, 0.5f));
-        StartCoroutine(Ring(ground, 4.5f * power, 0.5f, Color.white, 0.35f));
-        StartCoroutine(Ring(ground, 7.5f * power, 0.3f, secondColor, 0.7f));
-        StartCoroutine(MagicCircle(ground, 3.5f * power, 0.9f));
-        StartCoroutine(Pillar(impact, 2.5f * power, 0.6f));
-        StartCoroutine(Glow(impact + Vector3.up, mainColor, 20f, 0.5f));
+        StartCoroutine(Ring(ground, 6f * power, 0.4f, mainColor, 0.45f));
+        StartCoroutine(Ring(ground, 4f * power, 0.2f, Color.white, 0.3f));
+        StartCoroutine(MagicCircle(ground, 2.5f * power, 0.6f));
+        StartCoroutine(Pillar(impact, 1.2f * power, 0.4f));
+        StartCoroutine(Glow(impact + Vector3.up, mainColor, 10f, 0.4f));
 
-        for (int i = 0; i < 80; i++)
+        for (int i = 0; i < 35; i++)
         {
             Vector3 way = Random.onUnitSphere;
             way.y = Mathf.Abs(way.y);
             Spark(impact + Vector3.up * 0.4f, way * Random.Range(5f, 14f), 0.6f);
         }
 
-        whiteFlash = 0.6f;
-        fovKick = 14f;
-        CameraController.Shake(0.7f * shake);
+        whiteFlash = 0.2f;
+        fovKick = 7f;
+        CameraController.Shake(0.35f * shake);
+        if (explosionSound != null) audioSource.PlayOneShot(explosionSound, explosionVolume);
         if (slowMotion) StartCoroutine(SlowMotion());
     }
 
     IEnumerator SlowMotion()
     {
         slowed = true;
-        Time.timeScale = 0.2f;
-        yield return new WaitForSecondsRealtime(0.25f);
+        Time.timeScale = 0.35f;
+        yield return new WaitForSecondsRealtime(0.18f);
         Time.timeScale = 1f;
         slowed = false;
     }

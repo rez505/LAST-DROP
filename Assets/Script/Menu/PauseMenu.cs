@@ -5,6 +5,11 @@ using UnityEngine.SceneManagement;
 [RequireComponent(typeof(PlayerController))]
 public class PauseMenu : MonoBehaviour
 {
+    [Header("Hình menu (để trống thì dùng giao diện đơn giản)")]
+    public Texture2D panelImage;
+    public Texture2D titleImage;
+    public Texture2D resumeImage, restartImage, quitImage;
+
     PlayerController player;
     HealSystem heal;
     CameraController cameraController;
@@ -78,9 +83,11 @@ public class PauseMenu : MonoBehaviour
 
         Fill(new Rect(0, 0, Screen.width, Screen.height), new Color(0f, 0f, 0.05f, 0.7f));
         Rect panel = new Rect(Screen.width / 2f - 280 * s, 200 * s, 560 * s, 660 * s);
-        Fill(panel, new Color(0.94f, 0.76f, 0.35f));
-        Fill(new Rect(panel.x + 6 * s, panel.y + 6 * s, panel.width - 12 * s, panel.height - 12 * s),
-            new Color(0.11f, 0.1f, 0.2f));
+        if (panelImage != null) GUI.DrawTexture(panel, panelImage);
+        else Fill(panel, new Color(0.11f, 0.1f, 0.2f));
+
+        Rect ribbon = new Rect(Screen.width / 2f - 240 * s, 170 * s, 480 * s, 110 * s);
+        if (titleImage != null) GUI.DrawTexture(ribbon, titleImage);
 
         var title = new GUIStyle(GUI.skin.label)
         {
@@ -88,12 +95,12 @@ public class PauseMenu : MonoBehaviour
             fontStyle = FontStyle.Bold,
             fontSize = Mathf.RoundToInt(60 * s)
         };
-        title.normal.textColor = new Color(1f, 0.82f, 0.3f);
-        GUI.Label(new Rect(panel.x, panel.y + 30 * s, panel.width, 90 * s), "TẠM DỪNG", title);
+        title.normal.textColor = new Color(1f, 0.93f, 0.65f);
+        GUI.Label(ribbon, "TẠM DỪNG", title);
 
-        if (Button(panel, 160, "TIẾP TỤC", s)) StartCoroutine(Resume());
-        if (Button(panel, 270, "CHƠI LẠI", s)) Restart();
-        if (Button(panel, 380, "THOÁT", s)) Quit();
+        if (Button(panel, 160, "TIẾP TỤC", resumeImage, s)) StartCoroutine(Resume());
+        if (Button(panel, 270, "CHƠI LẠI", restartImage, s)) Restart();
+        if (Button(panel, 380, "THOÁT", quitImage, s)) Quit();
 
         // Thanh chỉnh âm lượng chung
         title.fontSize = Mathf.RoundToInt(28 * s);
@@ -105,14 +112,26 @@ public class PauseMenu : MonoBehaviour
             AudioListener.volume, 0f, 1f);
     }
 
-    bool Button(Rect panel, float y, string text, float s)
+    bool Button(Rect panel, float y, string text, Texture2D image, float s)
     {
-        var style = new GUIStyle(GUI.skin.button)
+        Rect rect = new Rect(panel.x + 90 * s, panel.y + y * s, panel.width - 180 * s, 86 * s);
+        var style = new GUIStyle(image != null ? GUI.skin.label : GUI.skin.button)
         {
+            alignment = TextAnchor.MiddleCenter,
             fontStyle = FontStyle.Bold,
             fontSize = Mathf.RoundToInt(36 * s)
         };
-        return GUI.Button(new Rect(panel.x + 90 * s, panel.y + y * s, panel.width - 180 * s, 86 * s), text, style);
+        if (image == null) return GUI.Button(rect, text, style);
+
+        // Rê chuột vào thì nút phóng to
+        Rect shown = rect;
+        if (rect.Contains(Event.current.mousePosition))
+            shown = new Rect(rect.x - 10 * s, rect.y - 4 * s, rect.width + 20 * s, rect.height + 8 * s);
+
+        GUI.DrawTexture(shown, image);
+        style.normal.textColor = style.hover.textColor = Color.white;
+        GUI.Label(new Rect(shown.x + 30 * s, shown.y, shown.width - 30 * s, shown.height), text, style);
+        return GUI.Button(rect, GUIContent.none, GUIStyle.none);
     }
 
     void Fill(Rect rect, Color color)
